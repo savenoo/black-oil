@@ -386,9 +386,12 @@ body.has-order .cupring{bottom:calc(90px + env(safe-area-inset-bottom))}
 .cr-panel a:hover,.cr-panel a[aria-current="true"]{background:var(--accent-muted)}
 
 /* preorder bar and sheet */
-.orderbar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(130%);transition:transform .5s var(--ease-out);pointer-events:none}
-body.has-order .orderbar{transform:none}
-body.has-order.in-hero .orderbar{transform:translateY(130%)}
+/* hidden means hidden: iPhone Safari draws the page under its see-through bottom toolbar,
+   so a bar that is only pushed down still shows through. When hidden it also fades out and
+   turns invisible once it has slid away. */
+.orderbar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(130%);opacity:0;visibility:hidden;transition:transform .5s var(--ease-out),opacity .3s var(--ease-out),visibility 0s linear .5s;pointer-events:none}
+body.has-order .orderbar{transform:none;opacity:1;visibility:visible;transition:transform .5s var(--ease-out),opacity .3s var(--ease-out),visibility 0s}
+body.has-order.in-hero .orderbar{transform:translateY(130%);opacity:0;visibility:hidden;transition:transform .5s var(--ease-out),opacity .3s var(--ease-out),visibility 0s linear .5s}
 body.has-order.in-hero .orderbar .ob-btn{pointer-events:none}
 body.has-order .orderbar .ob-btn{pointer-events:auto}
 .ob-btn{width:min(560px,100%);margin:0 auto;min-height:58px;padding:0 18px;border:0;border-radius:18px;background:var(--brand);color:var(--panel);display:flex;align-items:center;gap:12px;box-shadow:0 14px 34px rgba(34,21,15,.3)}
@@ -1346,8 +1349,13 @@ video.addEventListener('error', () => {
 });
 
 /* first frame shown and decoder warmed (play, then pause at once), then jump to where the page is */
+let priming = false;
 function primeVideo() {
+  let done = false;
   const ready = () => {
+    if (done) return;
+    done = true;
+    priming = false;
     video.pause();
     reviving = false;
     clearTimeout(reviveTimer);
@@ -1355,9 +1363,24 @@ function primeVideo() {
     stage.classList.add('video-ready');
     requestSeek(heroProgress() * video.duration, true);
   };
+  priming = true;
+  /* stop the instant playback really starts, not when the promise gets round to resolving:
+     on iPhones that promise can come late and the film would run on by itself meanwhile */
+  video.addEventListener('playing', ready, { once: true });
+  setTimeout(ready, 350);
   const p = video.play();
   if (p && p.then) p.then(ready, ready); else ready();
 }
+/* the film only ever moves with the scroll: any playback we did not ask for is stopped at once
+   (iOS can resume a muted inline video on its own, for example when you come back from another app) */
+function holdStill() {
+  if (priming || video.paused) return;
+  video.pause();
+  if (isFinite(video.duration)) { seekBusy = false; pendingTime = null; requestSeek(heroProgress() * video.duration, true); }
+}
+video.addEventListener('play', holdStill);
+video.addEventListener('playing', holdStill);
+video.addEventListener('timeupdate', holdStill);
 function attachVideo() {
   if (heroURL) URL.revokeObjectURL(heroURL);
   heroURL = URL.createObjectURL(heroBlob);
