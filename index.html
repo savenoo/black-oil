@@ -1,0 +1,1767 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>BLACK OIL, кофейня в Семее: меню и предзаказ</title>
+<meta name="description" content="Меню кофейни BLACK OIL в Семее: 9 разделов, 61 блюдо, цены в тенге. Предзаказ в WhatsApp. Магжана Жумабаева, 58 и проспект Шакарима, 54.">
+<meta name="theme-color" content="#2D180B">
+<link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+<link rel="canonical" href="https://savenoo.github.io/black-oil/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="BLACK OIL, кофейня в Семее">
+<meta property="og:description" content="Меню, цены и предзаказ в WhatsApp.">
+<meta property="og:image" content="https://savenoo.github.io/black-oil/assets/hero-ending.jpg">
+<meta property="og:url" content="https://savenoo.github.io/black-oil/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Great+Vibes&family=PT+Mono&family=PT+Serif:ital,wght@0,700;1,400&display=swap">
+<style>
+:root{
+  --canvas:#F4EADC;--panel:#FBF5EC;--brand:#562D26;--accent:#B8844F;--accent-hover:#C79461;
+  --accent-muted:rgba(184,132,79,.18);--text-2:#6B4E40;--text:#22150F;--ink:#F6ECDF;
+  --espresso:#2D180B;--line:#977868;--hair:rgba(86,45,38,.14);
+  --scrim:20,12,8;
+  --tshadow:0 1px 2px rgba(20,12,8,.95),0 3px 12px rgba(20,12,8,.78),0 10px 44px rgba(20,12,8,.8);
+  --ease-out:cubic-bezier(.22,.8,.24,1);--ease-io:cubic-bezier(.65,0,.35,1);
+  --navh:56px;--chipsh:58px;
+  --serif:'PT Serif',Georgia,serif;--sans:'Golos Text',system-ui,-apple-system,'Segoe UI',sans-serif;--mono:'PT Mono',ui-monospace,Consolas,monospace;
+  --script:'Great Vibes','PT Serif',Georgia,serif;
+}
+*,*::before,*::after{box-sizing:border-box}
+html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--canvas)}
+body{margin:0;overflow-x:hidden;overflow-x:clip;font:400 16px/1.5 var(--sans);color:var(--text);background:var(--canvas);-webkit-font-smoothing:antialiased;animation:pagein .7s var(--ease-out) backwards}
+@keyframes pagein{from{opacity:0}}
+h1,h2,h3,h4,p,figure,blockquote,ul{margin:0}
+ul{padding:0;list-style:none}
+img{max-width:100%;display:block}
+a{color:inherit}
+button{font:inherit;color:inherit;cursor:pointer}
+.mono{font-family:var(--mono)}
+.sr-only{position:absolute!important;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap;border:0}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.skip{position:fixed;left:12px;top:-60px;z-index:100;background:var(--accent);color:var(--text);padding:10px 16px;border-radius:10px;text-decoration:none;transition:top .3s var(--ease-out)}
+.skip:focus{top:12px}
+
+/* one environment: warm glow and grain behind everything */
+.env{position:fixed;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.env::before{content:"";position:absolute;inset:-30%;background:radial-gradient(40% 35% at 30% 30%,rgba(184,132,79,.16),transparent 70%),radial-gradient(35% 30% at 75% 70%,rgba(86,45,38,.10),transparent 70%);animation:glow 70s var(--ease-io) -20s infinite alternate}
+.env::after{content:"";position:absolute;inset:0;opacity:.32;background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='2' stitchTiles='stitch'/><feColorMatrix values='0 0 0 0 .13  0 0 0 0 .08  0 0 0 0 .05  0 0 0 .45 0'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>")}
+@keyframes glow{to{transform:translate3d(8%,6%,0) rotate(8deg)}}
+
+/* buttons */
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:48px;padding:0 22px;border-radius:999px;border:1.5px solid transparent;font:500 16px/1.1 var(--sans);text-decoration:none;white-space:nowrap;transition:background-color .35s var(--ease-out),color .35s var(--ease-out),border-color .35s var(--ease-out),transform .35s var(--ease-out)}
+.btn:active{transform:scale(.97)}
+.btn-accent{background:var(--accent);color:var(--text)}
+.btn-accent:hover{background:var(--accent-hover)}
+.btn-ghost{border-color:rgba(246,236,223,.72);color:var(--ink);background:rgba(20,12,8,.32);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.btn-ghost:hover{background:rgba(246,236,223,.14)}
+.btn-line{border-color:var(--line);color:var(--brand)}
+.btn-line:hover{background:var(--brand);border-color:var(--brand);color:var(--panel)}
+.btn-sm{min-height:38px;padding:0 15px;font-size:14px}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+
+/* nav */
+.nav{position:fixed;top:0;left:0;right:0;z-index:50;height:var(--navh);padding:0 14px;padding-top:env(safe-area-inset-top);display:flex;align-items:center;gap:12px;color:var(--ink);transition:color .4s var(--ease-out)}
+.nav::before,.nav::after{content:"";position:absolute;inset:0;z-index:-1;transition:opacity .45s var(--ease-out)}
+.nav::before{background:linear-gradient(to bottom,rgba(20,12,8,.6),rgba(20,12,8,0))}
+.nav::after{opacity:0;background:rgba(244,234,220,.9);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+.nav.solid{color:var(--text)}
+.nav.solid::before{opacity:0}
+.nav.solid::after{opacity:1}
+.nav-brand{flex:none;display:flex;align-items:center;justify-content:center;min-width:44px;min-height:44px;text-decoration:none;transition:color .4s var(--ease-out)}
+.nav.solid .nav-brand{color:var(--brand)}
+/* the traced cup mark, drawn in the nav's own colour */
+.logo-mark{display:block;width:30px;height:38px;fill:currentColor}
+.nav-links{flex:1;display:flex;justify-content:space-evenly;gap:8px;min-width:0}
+.nav-links a{font-size:15px;text-decoration:none;display:inline-flex;align-items:center;min-height:44px;opacity:.92;transition:opacity .3s}
+.nav-links a:hover{opacity:1;text-decoration:underline;text-underline-offset:4px}
+/* a smaller, squarer preorder button; the tap area stays 44px tall */
+.nav .nav-cta{flex:none;position:relative;min-height:32px;padding:0 12px;border-radius:9px;font-size:14px}
+.nav .nav-cta::after{content:"";position:absolute;inset:-6px -4px}
+@media (max-width:369px){.nav-cta{display:none}}
+@media (min-width:760px){.nav-links{justify-content:center;gap:44px}}
+
+/* hero */
+.hero{position:relative;height:500vh;height:500svh;background:var(--espresso)}
+.stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--espresso);color:var(--ink)}
+.vwrap{position:absolute;inset:0}
+/* phone: the film box keeps its 9:16 shape and slides sideways with --vx (set from scroll),
+   so the portafilter starts dead centre and the camera drifts right to show the cup handle */
+.poster,.vwrap video{position:absolute;top:0;left:50%;height:100%;width:max(100%,calc(100vh*9/16));width:max(100%,calc(100lvh*9/16));transform:translate3d(calc(-50% - max(0px,100% - 100vw)*var(--vx,-.08)),0,0);will-change:transform}
+.poster{background:var(--espresso) 50% 55%/cover no-repeat}
+.poster-end{opacity:0;transition:opacity .9s var(--ease-out)}
+.vwrap video{object-fit:cover;object-position:50% 55%;opacity:0;transition:opacity .8s var(--ease-out)}
+.stage.video-ready video{opacity:1}
+.stage.video-failed video{display:none}
+.stage.video-failed.late .poster-end{opacity:1}
+.scrim{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 120% 90% at 50% 45%,rgba(var(--scrim),0) 40%,rgba(var(--scrim),.55) 100%)}
+.loader{position:absolute;left:50%;bottom:calc(3svh + env(safe-area-inset-bottom));width:34px;height:34px;margin-left:-17px;color:rgba(246,236,223,.75);transition:opacity .6s var(--ease-out)}
+.loader svg{width:100%;height:100%;transform:rotate(-90deg)}
+.loader .track{stroke:rgba(246,236,223,.18)}
+.stage.video-ready .loader,.stage.video-failed .loader{opacity:0}
+.cue{position:absolute;left:50%;bottom:calc(3svh + env(safe-area-inset-bottom));width:28px;height:28px;margin-left:-14px;color:rgba(246,236,223,.8);opacity:0;transition:opacity .8s var(--ease-out) .3s;pointer-events:none}
+.stage.video-ready .cue,.stage.video-failed .cue{opacity:1}
+.cue svg{width:100%;height:100%;animation:cue 2.6s var(--ease-io) -1s infinite}
+@keyframes cue{50%{transform:translateY(6px)}}
+.stage.past-cue .cue{opacity:0;transition-delay:0s}
+
+.band{position:absolute;inset:0;display:flex;flex-direction:column;padding:calc(var(--navh) + 5svh) 22px calc(100lvh - 100svh + 11svh);opacity:0;pointer-events:none;text-shadow:var(--tshadow)}
+.band::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:calc(.25 + .75*var(--k,1))}
+.band.on .btn{pointer-events:auto}
+.band .btn{text-shadow:none}
+.bin{position:relative}
+.b1{justify-content:flex-end;padding-left:12px;padding-right:12px;padding-bottom:calc(100lvh - 100svh + 8svh)}
+.b1 .bin{display:flex;flex-direction:column-reverse;container-type:inline-size}
+.b1::before{background:linear-gradient(to top,rgba(var(--scrim),.74) 0%,rgba(var(--scrim),.5) 26%,rgba(var(--scrim),0) 58%)}
+.b2{justify-content:flex-start;padding-top:calc(var(--navh) + 8svh)}
+.b2::before{background:linear-gradient(to bottom,rgba(var(--scrim),.8) 0%,rgba(var(--scrim),.7) 38%,rgba(var(--scrim),0) 68%)}
+.b3{justify-content:flex-start;align-items:center;text-align:center}
+.b3::before{background:radial-gradient(ellipse 100% 52% at 50% 20%,rgba(var(--scrim),.66) 0%,rgba(var(--scrim),.42) 50%,rgba(var(--scrim),0) 82%)}
+.b3 .ctas{justify-content:center}
+
+.h-hero{font:700 clamp(52px,15vw,96px)/.95 var(--serif);letter-spacing:.015em;margin:12px 0 14px}
+/* the wordmark runs the full width of the screen along the bottom */
+.b1 .h-hero{font-size:16.2vw;font-size:calc(100cqw/5.34);line-height:.84;letter-spacing:.01em;white-space:nowrap;margin:0}
+.b1 .line{font:400 clamp(34px,9.6vw,58px)/1.12 var(--script);max-width:none;margin:0 0 4px 4px}
+.h-band{font:400 clamp(52px,14.4vw,92px)/1.06 var(--script);max-width:9em}
+.b3 .h-band{margin-inline:auto}
+.line{font-size:18px;line-height:1.45;max-width:30ch;margin-top:14px}
+.b3 .line{margin:12px auto 22px}
+
+/* entrances, all scrubbed off --k */
+.split .w{display:inline-block;white-space:nowrap}
+.b1 .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*2.8,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*-24px))}
+/* band 2 is written in, word by word, left to right like a pen */
+.b2 .h-band .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*2.6,1);-webkit-clip-path:inset(-1em calc((1 - var(--kc))*(100% + 2em) - 1em) -1em -1em);clip-path:inset(-1em calc((1 - var(--kc))*(100% + 2em) - 1em) -1em -1em)}
+.b2 .line .w{--kc:clamp(0,(var(--k,0) - .35 - var(--th,0)*.5)*3,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*14px))}
+.b3 .h-band .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*3,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*22px))}
+.b3 .sub{display:grid;--ks:clamp(0,(var(--k,0) - .62)*4,1)}
+.b3 .sub>span{grid-area:1/1}
+.b3 .sub .sharp{opacity:var(--ks)}
+.b3 .sub .soft{filter:blur(10px);opacity:calc(min(1,var(--ks)*3)*(1 - var(--ks)))}
+.b3 .ctas{--kb:clamp(0,(var(--k,0) - .78)*5,1);opacity:var(--kb);transform:translateY(calc((1 - var(--kb))*14px))}
+
+/* desktop and landscape: the vertical film stands as a column, captions beside it */
+@media (orientation:landscape){
+  .stage{--colw:min(100%,calc(100lvh*9/16));--side:calc((100% - var(--colw))/2)}
+  .vwrap{left:var(--side);right:var(--side)}
+  .vwrap::before,.vwrap::after{content:"";position:absolute;top:0;bottom:0;width:18%;z-index:2;pointer-events:none}
+  .vwrap::before{left:-1px;background:linear-gradient(to right,var(--espresso),rgba(45,24,11,0))}
+  .vwrap::after{right:-1px;background:linear-gradient(to left,var(--espresso),rgba(45,24,11,0))}
+  .band{padding-top:var(--navh);padding-bottom:0;justify-content:center}
+  .b1{justify-content:flex-end;padding:var(--navh) max(3vw,20px) 8vh}
+  .b3{align-items:flex-start;text-align:left;padding-left:max(5vw,28px);padding-right:calc(100% - var(--side) + 2.5vw)}
+  .b2{align-items:flex-end;text-align:right;padding-right:max(5vw,28px);padding-left:calc(100% - var(--side) + 2.5vw)}
+  .b2 .line{margin-left:auto}
+  .b3 .ctas{justify-content:flex-start}
+  .b3 .line{margin:14px 0 24px}
+  .b3::before{background:linear-gradient(to right,rgba(var(--scrim),.5),rgba(var(--scrim),0) 45%)}
+  .b2::before{background:linear-gradient(to left,rgba(var(--scrim),.5),rgba(var(--scrim),0) 45%)}
+  .h-hero{font-size:clamp(40px,4.2vw,76px)}
+  .b1 .line{font-size:clamp(40px,3.6vw,64px)}
+  .h-band{font-size:clamp(50px,5vw,84px);max-width:8em}
+  .b3 .h-band{margin-inline:0}
+  .line{font-size:clamp(17px,1.35vw,21px)}
+  .poster,.vwrap video{left:0;width:100%;transform:translateZ(0);object-position:50% 50%}
+}
+
+/* static hero: reduced motion and phones held sideways */
+.static-hero{display:none;position:relative;min-height:100vh;min-height:100svh;background:var(--espresso);color:var(--ink);text-shadow:var(--tshadow)}
+.sh-bg{position:absolute;inset:0;background:var(--espresso) url("assets/hero-ending.jpg") 80% 100%/cover no-repeat}
+.sh-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(var(--scrim),.72) 0%,rgba(var(--scrim),.42) 42%,rgba(var(--scrim),0) 66%)}
+.sh-in{position:relative;align-self:start;padding:calc(var(--navh) + 7svh) 22px 40px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.sh-in .line{margin:4px auto 24px}
+.sh-in .btn{text-shadow:none}
+@media (orientation:landscape){
+  .sh-bg{background-size:auto 100%;background-position:88% 100%}
+  .sh-bg::after{background:linear-gradient(to right,rgba(var(--scrim),.85) 0%,rgba(var(--scrim),.5) 40%,rgba(var(--scrim),0) 60%)}
+  .sh-in{align-self:center;text-align:left;align-items:flex-start;padding:var(--navh) 0 0 max(6vw,28px);max-width:min(560px,60vw)}
+  .sh-in .line{margin:4px 0 24px}
+}
+@media (prefers-reduced-motion: reduce), (orientation: landscape) and (pointer: coarse) and (max-height: 560px){
+  .hero{height:auto}
+  .stage{display:none}
+  .static-hero{display:grid}
+}
+
+/* sections */
+.wrap{width:min(1180px,100%);margin:0 auto;padding:0 16px}
+.sec{position:relative}
+.h-sec{font:400 clamp(58px,16vw,104px)/1.08 var(--script);color:var(--brand)}
+.menu .h-sec{font-size:clamp(84px,24vw,148px);line-height:1}
+
+/* reveal entrances */
+.js [data-reveal]{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease-out),transform .9s var(--ease-out)}
+.js [data-reveal].in{opacity:1;transform:none}
+
+/* menu */
+.menu{padding:92px 0 40px}
+.menu .sec-head{position:relative;padding-bottom:18px}
+.menu .sec-head::before{content:"";position:absolute;left:-10%;top:-40%;width:70%;height:180%;z-index:-1;background:radial-gradient(closest-side,rgba(184,132,79,.16),transparent);opacity:.6}
+.menu.live .sec-head::before{animation:breathe 9s var(--ease-io) -3s infinite alternate}
+@keyframes breathe{to{opacity:1;transform:translate3d(6%,4%,0) scale(1.06)}}
+.chips{position:sticky;top:var(--navh);z-index:20;margin-top:14px;background:rgba(244,234,220,.92);-webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);border-bottom:1px solid var(--hair)}
+.chips-in{display:flex;gap:8px;overflow-x:auto;padding:10px 16px;scrollbar-width:none;width:min(1180px,100%);margin:0 auto;overscroll-behavior-x:contain}
+.chips-in::-webkit-scrollbar{display:none}
+.chips a{flex:none;display:inline-flex;align-items:center;min-height:38px;padding:0 15px;border-radius:999px;border:1px solid var(--line);font-size:14px;color:var(--brand);text-decoration:none;white-space:nowrap;transition:background-color .35s var(--ease-out),color .35s var(--ease-out),border-color .35s var(--ease-out)}
+.chips a:hover{border-color:var(--brand)}
+.chips a[aria-current="true"]{background:var(--brand);border-color:var(--brand);color:var(--panel)}
+.menu-wrap{position:relative;padding-left:26px}
+/* the reading line: rounded at both ends, the fill slides down (eased in JS) with a crema-coloured tip */
+.menu-line{position:absolute;left:11px;top:24px;bottom:0;width:4px;border-radius:4px;background:var(--accent-muted);overflow:hidden;transform:translateZ(0)}
+.menu-line i{position:absolute;left:0;right:0;top:0;height:100%;border-radius:4px;background:linear-gradient(to bottom,var(--brand) 0,var(--brand) calc(100% - 70px),var(--accent) 100%);transform:translate3d(0,calc((var(--mp,0) - 1)*100%),0);will-change:transform}
+.msec{scroll-margin-top:calc(var(--navh) + var(--chipsh) + 8px);padding-top:30px}
+.msec-head{display:flex;align-items:baseline;gap:10px;margin-bottom:14px}
+.msec-head h3{font:400 clamp(42px,11.4vw,60px)/1.12 var(--script);color:var(--brand)}
+.pour{flex:1;align-self:center;height:1px;position:relative;overflow:hidden;min-width:20px}
+.pour i{position:absolute;inset:0;background:linear-gradient(90deg,var(--accent),rgba(184,132,79,0));transform:scaleX(0);transform-origin:left;transition:transform 1.6s var(--ease-out) .2s}
+.msec.in .pour i{transform:scaleX(1)}
+.dishes{display:grid;gap:12px}
+.dish{display:grid;grid-template-columns:104px 1fr;gap:14px;padding:12px;background:var(--panel);border:1px solid var(--hair);border-radius:18px}
+.dish--text{grid-template-columns:1fr;padding:16px}
+.js .msec .dish{opacity:0;transform:translateY(16px);transition:opacity .8s var(--ease-out),transform .8s var(--ease-out)}
+.js .msec.in .dish{opacity:1;transform:none}
+.msec.in .dish:nth-child(2){transition-delay:70ms}
+.msec.in .dish:nth-child(3){transition-delay:140ms}
+.msec.in .dish:nth-child(4){transition-delay:210ms}
+.msec.in .dish:nth-child(5){transition-delay:280ms}
+.msec.in .dish:nth-child(6){transition-delay:350ms}
+.msec.in.done .dish:nth-child(n){transition-delay:0ms}
+.dish-ph{aspect-ratio:1;border-radius:12px;overflow:hidden;background:#EADCC8}
+.dish-ph img{width:100%;height:100%;object-fit:cover}
+.dish-body{display:flex;flex-direction:column;gap:6px;min-width:0}
+.dish-name{font:700 17px/1.22 var(--serif);color:var(--brand)}
+.dish-tags{display:flex;flex-wrap:wrap;gap:6px}
+.tag{font-size:11px;letter-spacing:.04em;padding:3px 9px;border-radius:999px;background:var(--accent-muted);color:var(--text-2)}
+.dish-desc{font-size:14px;line-height:1.45;color:var(--text-2)}
+.kbju{display:flex;flex-wrap:wrap;gap:2px 12px;font-size:12px;color:var(--text-2)}
+.kbju b{font-weight:400;color:var(--brand);margin-right:4px}
+.dish-al{font-size:12px;color:var(--text-2)}
+.dish-foot{margin-top:auto;padding-top:4px;display:flex;align-items:center;justify-content:space-between;gap:10px}
+.price{font-size:15px;color:var(--text)}
+.add{position:relative;flex:none;width:44px;height:44px;border-radius:50%;border:1.5px solid var(--line);background:transparent;color:var(--brand);font:400 24px/1 var(--mono);display:grid;place-items:center;transition:background-color .3s var(--ease-out),color .3s var(--ease-out),border-color .3s var(--ease-out),transform .3s var(--ease-out)}
+.add:hover{border-color:var(--brand)}
+.add:active{transform:scale(.92)}
+.add[data-qty]{background:var(--brand);border-color:var(--brand);color:var(--panel)}
+.add[data-qty]::after{content:attr(data-qty);position:absolute;top:-5px;right:-5px;min-width:21px;height:21px;padding:0 5px;border-radius:11px;background:var(--accent);color:var(--text);font:400 12px/21px var(--mono)}
+@media (min-width:760px){
+  .wrap{padding:0 28px}
+  .menu-wrap{padding-left:40px}
+  .menu-line{left:15px}
+  .dishes{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+  .dish{grid-template-columns:1fr;grid-template-rows:auto 1fr;padding:0;overflow:hidden}
+  .dish-ph{aspect-ratio:4/3;border-radius:0}
+  .dish-body{padding:16px 18px 18px}
+  .dish--text{grid-column:1/-1;padding:0;order:1}
+  .dish--text .dish-body{flex-direction:row;flex-wrap:wrap;align-items:baseline;column-gap:18px}
+  .dish--text .dish-name{flex:1 1 220px}
+  .dish--text .dish-foot{margin-top:0;margin-left:auto;gap:16px}
+}
+@media (min-width:1100px){.dishes{grid-template-columns:repeat(3,minmax(0,1fr))}}
+
+/* reviews */
+.dark{background:var(--espresso);color:var(--ink)}
+.reviews{padding:96px 0;overflow:hidden;margin-top:60px}
+.reviews .h-sec{color:var(--ink)}
+.quotes{display:grid;gap:34px;margin-top:40px}
+/* each quote opens with a coffee bean, set to its left */
+.q{display:grid;grid-template-columns:auto minmax(0,1fr);column-gap:14px}
+.q blockquote,.q figcaption{grid-column:2}
+.q blockquote p{font:400 italic clamp(24px,6.6vw,34px)/1.28 var(--serif);max-width:24ch}
+.q figcaption{margin-top:12px;font:400 12px/1 var(--mono);letter-spacing:.12em;text-transform:uppercase;color:rgba(246,236,223,.72)}
+.q::before{content:"";grid-column:1;grid-row:1;align-self:start;width:16px;height:22px;margin-top:.2em;font-size:clamp(24px,6.6vw,34px);transform:rotate(-28deg);background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 28'><defs><radialGradient id='g' cx='.36' cy='.3' r='.85'><stop offset='0' stop-color='%23D6A46D'/><stop offset='1' stop-color='%238C5A32'/></radialGradient></defs><ellipse cx='10' cy='14' rx='9' ry='13' fill='url(%23g)'/><path d='M10 1.6C6.6 6 13.4 9.2 10 14s3.4 8-0 12.4' fill='none' stroke='%232D180B' stroke-width='1.7' stroke-linecap='round'/></svg>") center/contain no-repeat}
+.js .quotes .q{opacity:0;transform:translateY(20px);transition:opacity 1s var(--ease-out),transform 1s var(--ease-out)}
+.js .quotes.in .q{opacity:1;transform:none}
+.quotes.in .q:nth-child(2){transition-delay:120ms}
+.quotes.in .q:nth-child(3){transition-delay:240ms}
+.quotes.in .q:nth-child(4){transition-delay:360ms}
+.quotes.in.done .q:nth-child(n){transition-delay:0ms}
+.motes{position:absolute;inset:0;pointer-events:none}
+.motes i{position:absolute;width:3px;height:3px;border-radius:50%;background:rgba(232,190,140,.55);opacity:0}
+.reviews.live .motes i{animation:mote 18s linear infinite}
+.motes i:nth-child(1){left:12%;top:70%;animation-delay:-2s!important}
+.motes i:nth-child(2){left:28%;top:40%;animation-delay:-9s!important;animation-duration:22s!important}
+.motes i:nth-child(3){left:46%;top:80%;animation-delay:-5s!important}
+.motes i:nth-child(4){left:63%;top:30%;animation-delay:-13s!important;animation-duration:24s!important}
+.motes i:nth-child(5){left:78%;top:62%;animation-delay:-7s!important}
+.motes i:nth-child(6){left:88%;top:20%;animation-delay:-15s!important;animation-duration:20s!important}
+.motes i:nth-child(7){left:36%;top:12%;animation-delay:-11s!important}
+@keyframes mote{0%{opacity:0;transform:translate3d(0,0,0)}20%{opacity:.8}80%{opacity:.6}100%{opacity:0;transform:translate3d(30px,-120px,0)}}
+@media (min-width:760px){
+  .quotes{grid-template-columns:1fr 1fr;column-gap:56px;row-gap:56px}
+  .quotes .q:nth-child(even){margin-top:64px}
+}
+
+/* places */
+.places{padding:96px 0 40px;overflow:hidden}
+.places::before{content:"";position:absolute;right:-180px;top:40px;width:420px;height:420px;border-radius:50%;border:2px dashed rgba(86,45,38,.12);pointer-events:none}
+.places.live::before{animation:spin 90s linear -30s infinite}
+@keyframes spin{to{transform:rotate(360deg)}}
+.pl-grid{display:grid;gap:16px;margin-top:34px}
+.pl{position:relative;overflow:hidden;padding:28px 22px 24px;border-radius:24px;background:var(--panel);border:1px solid var(--hair);display:flex;flex-direction:column;gap:8px}
+.pl-num{position:absolute;right:14px;top:-10px;font:700 128px/1 var(--serif);color:rgba(86,45,38,.07);pointer-events:none}
+.pl h3{font:700 clamp(24px,6.4vw,32px)/1.12 var(--serif);color:var(--brand);max-width:14ch;position:relative}
+.pl-sub{color:var(--text-2)}
+.pl-hours{font-size:15px;color:var(--text)}
+.pl-hours+.pl-hours{margin-top:-4px}
+.pl-am{display:flex;flex-wrap:wrap;gap:6px;margin-top:6px}
+.pl-am span{font-size:13px;padding:4px 10px;border-radius:999px;background:var(--accent-muted);color:var(--text-2)}
+.pl .btn{align-self:flex-start;margin-top:14px}
+@media (min-width:760px){.pl-grid{grid-template-columns:1fr 1fr;gap:20px}.pl{padding:36px 32px 30px}}
+
+/* faq */
+.faq{padding:80px 0 96px}
+.faq-grid{display:grid;gap:24px}
+.faq-h{display:flex;align-items:flex-end;gap:14px}
+.faq-h svg{width:34px;height:46px;flex:none;color:var(--accent)}
+.faq-h path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;opacity:.0}
+.faq.live .faq-h path{animation:steam 6.5s var(--ease-io) infinite}
+.faq-h path:nth-child(2){animation-delay:-2.2s!important}
+details{border-top:1px solid var(--hair)}
+details:last-child{border-bottom:1px solid var(--hair)}
+summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;align-items:baseline;gap:16px;padding:18px 0;min-height:44px;font:700 19px/1.3 var(--serif);color:var(--brand)}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";flex:none;font:400 24px/1 var(--mono);color:var(--accent);transition:transform .4s var(--ease-out)}
+details[open] summary::after{transform:rotate(45deg)}
+details p{padding:0 0 20px;color:var(--text-2);max-width:52ch}
+@media (min-width:860px){.faq-grid{grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:48px}}
+
+/* final */
+.final{position:relative;overflow:hidden;min-height:100vh;min-height:100svh;display:grid;color:var(--ink);background:var(--espresso)}
+.fin-media{position:absolute;inset:0}
+.fin-media img{width:100%;height:100%;object-fit:cover;object-position:80% 100%}
+.fin-media::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(var(--scrim),.78) 0%,rgba(var(--scrim),.45) 40%,rgba(var(--scrim),0) 64%)}
+.fin-in{position:relative;align-self:start;padding:84px 22px 40px;text-align:center;display:flex;flex-direction:column;align-items:center;text-shadow:var(--tshadow)}
+.fin-in .h-sec{color:var(--ink)}
+.fin-in p{margin:14px auto 24px;font-size:18px;max-width:30ch}
+.fin-in p a{text-decoration:none;border-bottom:1px solid rgba(246,236,223,.5);white-space:nowrap}
+.fin-in .btn{text-shadow:none}
+.fin-in .ctas{justify-content:center}
+.steam{width:90px;height:60px;margin-bottom:12px;color:rgba(232,190,140,.85);overflow:visible}
+.steam path{fill:none;stroke:currentColor;stroke-width:1.6;stroke-linecap:round;opacity:0}
+.final.live .steam path{animation:steam 7s var(--ease-io) infinite}
+.steam path:nth-child(2){animation-delay:-2.3s!important}
+.steam path:nth-child(3){animation-delay:-4.6s!important}
+@keyframes steam{0%{opacity:0;transform:translateY(10px)}35%{opacity:.85}100%{opacity:0;transform:translateY(-16px)}}
+@media (orientation:landscape) and (min-width:760px){
+  .final{grid-template-columns:1fr auto;align-items:center;min-height:auto;padding:80px max(5vw,28px)}
+  .fin-media{position:relative;inset:auto;order:2;height:min(82vh,760px);aspect-ratio:9/16;border-radius:28px;overflow:hidden}
+  .fin-media::after{display:none}
+  .fin-in{align-self:center;text-align:left;align-items:flex-start;padding:0 48px 0 0;text-shadow:none}
+  .fin-in p{margin:16px 0 26px}
+  .fin-in .ctas{justify-content:flex-start}
+}
+
+/* footer */
+.foot{padding:56px 0 40px;color:var(--text-2);font-size:15px}
+.foot-in{display:grid;gap:18px;justify-items:center;text-align:center}
+.foot-brand{display:flex;flex-direction:column;align-items:center;gap:10px;color:var(--brand);font:700 20px/1.2 var(--serif);letter-spacing:.08em}
+.foot-brand .logo-mark{width:35px;height:44px}
+/* plain icons, no circles: 2GIS, Instagram, WhatsApp; the 52px tap area stays */
+.foot-social{display:flex;justify-content:center;gap:10px}
+.foot-social a{width:52px;height:52px;display:grid;place-items:center;color:var(--brand);text-decoration:none;transition:color .35s var(--ease-out),transform .35s var(--ease-out)}
+.foot-social a:hover{color:var(--accent)}
+.foot-social a:active{transform:scale(.92)}
+.foot-social svg{width:30px;height:30px}
+.foot small{font:400 13px/1 var(--mono)}
+body.has-order .foot{padding-bottom:120px}
+
+/* signature: the logo ring fills as the menu is read */
+.cupring{position:fixed;right:14px;bottom:calc(16px + env(safe-area-inset-bottom));z-index:40;opacity:0;transform:translateY(16px) scale(.9);pointer-events:none;transition:opacity .5s var(--ease-out),transform .5s var(--ease-out),bottom .5s var(--ease-out)}
+.cupring.show{opacity:1;transform:none;pointer-events:auto}
+body.has-order .cupring{bottom:calc(90px + env(safe-area-inset-bottom))}
+.cr-btn{position:relative;width:62px;height:62px;border-radius:50%;border:0;padding:0;background:var(--panel);box-shadow:0 10px 30px rgba(34,21,15,.22),0 2px 6px rgba(34,21,15,.12);display:grid;place-items:center}
+.cr-btn .cr-ring{position:absolute;inset:0;width:100%;height:100%;transform:rotate(-90deg)}
+.cr-btn circle{fill:none;stroke-width:3}
+.cr-track{stroke:var(--accent-muted)}
+.cr-fill{stroke:var(--brand);stroke-dasharray:100;stroke-dashoffset:var(--mp,100);stroke-linecap:round}
+.cr-btn .cr-mark{width:28px;height:35px;color:var(--brand);transition:transform .5s var(--ease-out)}
+.cr-btn[aria-expanded="true"] .cr-mark{transform:rotate(-12deg) scale(.94)}
+.cr-panel{position:absolute;right:0;bottom:74px;width:236px;padding:14px 8px 8px;border-radius:20px;background:var(--panel);border:1px solid var(--hair);box-shadow:0 18px 50px rgba(34,21,15,.24);transform-origin:100% 100%;animation:pop .35s var(--ease-out)}
+.cr-panel[hidden]{display:none}
+@keyframes pop{from{opacity:0;transform:translateY(8px) scale(.96)}}
+.cr-title{padding:0 12px 8px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--text-2)}
+.cr-panel a{display:flex;align-items:center;min-height:44px;padding:0 12px;border-radius:12px;text-decoration:none;color:var(--brand);font-size:15px;transition:background-color .25s}
+.cr-panel a:hover,.cr-panel a[aria-current="true"]{background:var(--accent-muted)}
+
+/* preorder bar and sheet */
+.orderbar{position:fixed;left:0;right:0;bottom:0;z-index:45;padding:10px 12px calc(10px + env(safe-area-inset-bottom));transform:translateY(130%);transition:transform .5s var(--ease-out);pointer-events:none}
+body.has-order .orderbar{transform:none}
+body.has-order.in-hero .orderbar{transform:translateY(130%)}
+body.has-order.in-hero .orderbar .ob-btn{pointer-events:none}
+body.has-order .orderbar .ob-btn{pointer-events:auto}
+.ob-btn{width:min(560px,100%);margin:0 auto;min-height:58px;padding:0 18px;border:0;border-radius:18px;background:var(--brand);color:var(--panel);display:flex;align-items:center;gap:12px;box-shadow:0 14px 34px rgba(34,21,15,.3)}
+.ob-label{font:400 27px/1 var(--script);padding-top:2px}
+.ob-count{min-width:26px;height:26px;padding:0 7px;border-radius:13px;background:var(--accent);color:var(--text);font-size:13px;line-height:26px}
+.ob-sum{margin-left:auto;font-size:16px}
+.drop{position:fixed;z-index:60;width:12px;height:12px;border-radius:50%;background:var(--accent);pointer-events:none;box-shadow:0 0 0 3px rgba(184,132,79,.25)}
+dialog.sheet{width:100%;max-width:100%;max-height:86vh;max-height:86svh;margin:auto 0 0;padding:0;border:0;border-radius:24px 24px 0 0;background:var(--panel);color:var(--text);overscroll-behavior:contain}
+/* the sheet slides up from the bottom and slides back down when it closes; the shade fades with it */
+dialog.sheet[open]{animation:sheetin .46s var(--ease-out)}
+dialog.sheet::backdrop{background:rgba(20,12,8,.55)}
+dialog.sheet[open]::backdrop{animation:shadein .4s var(--ease-out)}
+dialog.sheet.closing{animation:sheetout .32s cubic-bezier(.5,0,.75,0) forwards}
+dialog.sheet.closing::backdrop{animation:shadeout .32s ease-in forwards}
+@keyframes sheetin{from{transform:translateY(100%)}}
+@keyframes sheetout{to{transform:translateY(100%)}}
+@keyframes shadein{from{opacity:0}}
+@keyframes shadeout{to{opacity:0}}
+.sheet-in{padding:18px 18px calc(18px + env(safe-area-inset-bottom));display:flex;flex-direction:column;gap:14px}
+.sheet-head{display:flex;align-items:center;justify-content:space-between;gap:12px}
+.sheet-head h2{font:400 40px/1.15 var(--script);color:var(--brand)}
+.x{width:44px;height:44px;border-radius:50%;border:1px solid var(--hair);background:transparent;font:400 22px/1 var(--mono);color:var(--brand)}
+.sheet-list{display:flex;flex-direction:column}
+.si{display:grid;grid-template-columns:1fr auto;gap:6px 12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--hair)}
+.si-name{font:700 16px/1.25 var(--serif);color:var(--brand)}
+.si-price{grid-column:1;font-size:13px;color:var(--text-2)}
+.si-ctl{grid-column:2;grid-row:1/3;display:flex;align-items:center;gap:6px}
+.si-ctl button{width:40px;height:40px;border-radius:50%;border:1.5px solid var(--line);background:transparent;font:400 20px/1 var(--mono);color:var(--brand)}
+.si-ctl span{min-width:24px;text-align:center;font:400 15px/1 var(--mono)}
+.sheet-sum{display:flex;justify-content:space-between;align-items:baseline;font-size:16px}
+.sheet-sum b{font-weight:400;font-size:18px}
+.btn-wide{width:100%}
+.btn-text{align-self:center;border:0;background:none;color:var(--text-2);text-decoration:underline;text-underline-offset:4px;min-height:44px;padding:0 12px;font-size:15px}
+.sheet-empty{color:var(--text-2);padding:8px 0}
+@media (min-width:640px){
+  dialog.sheet{max-width:520px;margin:auto;border-radius:24px}
+  dialog.sheet[open]{animation-name:sheetin-d}
+  dialog.sheet.closing{animation-name:sheetout-d}
+}
+@keyframes sheetin-d{from{transform:translateY(28px) scale(.97);opacity:0}}
+@keyframes sheetout-d{to{transform:translateY(28px) scale(.97);opacity:0}}
+body.sheet-open{overflow:hidden}
+
+@media (pointer:coarse){
+  .btn,.btn-sm{min-height:46px}
+  .chips a{min-height:44px}
+}
+@media (max-height:560px) and (orientation:landscape){.cue,.loader{display:none}}
+
+/* reduced motion: everything in its final state, nothing moves */
+@media (prefers-reduced-motion: reduce){
+  html{scroll-behavior:auto}
+  *,*::before,*::after{animation:none!important;transition:none!important;transition-delay:0s!important}
+  .js [data-reveal],.js .msec .dish,.js .quotes .q{opacity:1!important;transform:none!important}
+  .pour i,.menu-line i{transform:none!important}
+  .steam path,.faq-h path{opacity:.6!important}
+}
+.pinned .menu-line i,.pinned .pour i{transform:none!important}
+</style>
+<noscript><style>.stage{display:none!important}.hero{height:auto!important}.static-hero{display:grid!important}.cupring,.orderbar,.add{display:none!important}</style></noscript>
+</head>
+<body>
+<!-- the traced BLACK OIL cup mark, without its round badge; used by the nav, the menu ring and the footer -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><symbol id="bo-mark" viewBox="194 76 202 254">
+<path d="M242 119.2C241 120.12 238.08 122.52 236 124.8C233.920 127.08 231.4 129.92 229.6 132.8C227.8 135.68 226.12 138.8 225.2 142C224.28 145.2 224.12 148.32 224 152C223.88 155.68 223.72 160.12 224.4 164C225.08 167.88 226.48 171.52 228 175.2C229.52 178.88 231.92 182.4 233.6 186C235.28 189.6 236.92 193.12 238 196.8C239.08 200.48 239.88 203.68 240 208C240.12 212.32 239 220.32 238.8 222.8C243 222.72 255.12 222.4 264 222.4C272.88 222.4 283 222.48 292 222.8C301 223.12 310 223.32 318 224.4C326 225.48 333.32 227.2 340 229.2C346.68 231.2 352.32 233.920 358 236.4C363.68 238.88 368.6 241.48 374 244C379.4 246.52 387.68 250.32 390.4 251.6C390.2 249.32 389.8 242.28 389.2 238C388.6 233.72 387.88 230 386.8 226C385.72 222 384.2 217.8 382.8 214C381.4 210.2 379.72 207 378.4 203.2C377.08 199.4 375.4 193.2 374.8 191.2C374.08 192.68 371.88 197.32 370.4 200C368.92 202.68 367.6 204.92 366 207.2C364.4 209.48 361.68 212.52 360.8 213.6C360.68 211.68 360.6 205.6 360 202C359.4 198.4 358.52 195.28 357.2 192C355.88 188.72 354.2 185.72 352 182.4C349.8 179.08 346.92 175.52 344 172C341.08 168.48 337.72 164.52 334.4 161.2C331.08 157.88 327.08 155.12 324 152C320.92 148.88 318.32 145.72 316 142.4C313.68 139.08 311.72 135.72 310 132C308.28 128.28 306.6 124.68 305.6 120C304.6 115.32 304.28 109 304 104C303.72 99 304.48 93.88 304 90C303.52 86.12 301.68 82.32 301.2 80.8C299.4 81.52 293.8 83.2 290.4 85.2C287 87.2 283.72 90 280.8 92.8C277.88 95.6 275.2 98.68 272.8 102C270.4 105.32 268.28 108.8 266.4 112.8C264.52 116.8 262.68 121.48 261.6 126C260.52 130.52 260 135.68 260 140C260 144.32 260.72 147.68 261.6 152C262.48 156.32 264.6 163.68 265.2 166C264.08 165.28 260.4 163.28 258.4 161.6C256.4 159.92 254.8 158 253.2 156C251.6 154 250.08 152.28 248.8 149.6C247.52 146.92 246.28 143.28 245.6 140C244.92 136.72 245.4 133.48 244.8 130C244.2 126.52 242.48 121 242 119.2Z"/>
+<path d="M321.6 106.4C322.8 107.48 326.4 111 328.8 112.8C331.2 114.6 333.48 115.6 336 117.2C338.52 118.8 341.08 120.52 344 122.4C346.92 124.28 350.8 126.4 353.6 128.4C356.4 130.4 358.8 132.12 360.8 134.4C362.8 136.68 364.28 139.2 365.6 142C366.92 144.8 368.08 148.08 368.8 151.2C369.52 154.32 370.08 157.68 370 160.8C369.92 163.92 369.32 166.88 368.4 170C367.48 173.12 365.08 178 364.4 179.6C363.8 178.48 361.92 175.28 360.8 172.8C359.68 170.32 359.08 167.4 357.6 164.8C356.12 162.2 354.12 159.72 352 157.2C349.88 154.68 347.28 152.2 344.8 149.6C342.32 147 339.6 144.28 337.2 141.6C334.8 138.92 332.4 136.32 330.4 133.6C328.4 130.88 326.68 128 325.2 125.2C323.72 122.4 322.2 119.92 321.6 116.8C321 113.68 321.6 108.12 321.6 106.4Z"/>
+<path d="M240.8 234C243.32 233.72 249.48 232.72 256 232.4C262.52 232.08 272 232 280 232C288 232 297.32 232 304 232.4C310.68 232.8 314.68 233.52 320 234.4C325.32 235.28 331 236.32 336 237.6C341 238.88 345.48 240.4 350 242C354.52 243.6 358.92 245.12 363.2 247.2C367.48 249.28 373.52 253.2 375.6 254.4C372.32 254.68 363.28 255.8 356 256C348.72 256.2 339.32 256 332 255.6C324.68 255.2 318.68 254.52 312 253.6C305.32 252.68 298.32 251.32 292 250C285.68 248.68 279.68 247.12 274 245.6C268.32 244.08 263.52 242.72 258 240.8C252.48 238.88 243.68 235.12 240.8 234Z"/>
+<path fill-rule="evenodd" clip-rule="evenodd" d="M216 230.4C218.92 230.4 223.68 231.28 226.8 232.4C229.92 233.52 232.08 235.88 234.8 237.2C237.52 238.52 240.32 239.28 243.2 240.4C246.08 241.52 248.88 242.72 252 244C255.12 245.28 258.32 246.68 262 248C265.68 249.32 269.68 250.68 274 252C278.32 253.32 282.32 254.72 288 256C293.68 257.28 300 258.6 308 259.6C316 260.6 326.68 261.68 336 262C345.32 262.32 355.32 261.92 364 261.6C372.68 261.28 384.08 258.52 388 260C391.92 261.48 388.28 267.2 387.6 270.4C386.92 273.6 385.52 276.12 384 279.2C382.48 282.28 380.8 285.6 378.4 288.8C376 292 372.8 295.08 369.6 298.4C366.4 301.72 363.08 305.72 359.2 308.8C355.32 311.88 351.28 314.48 346.4 316.8C341.52 319.12 335.72 321.48 330 322.8C324.28 324.12 318 324.8 312 324.8C306 324.8 299.68 324 294 322.8C288.32 321.6 282.88 319.68 278 317.6C273.12 315.52 268.88 313.08 264.8 310.4C260.72 307.72 257.2 304.68 253.6 301.6C250 298.520 246.92 294.68 243.2 292C239.48 289.32 235.32 287.48 231.2 285.6C227.08 283.72 222 282.68 218.4 280.8C214.8 278.92 212.12 276.8 209.6 274.4C207.08 272 204.88 269.32 203.2 266.4C201.52 263.48 200.12 260.2 199.6 256.8C199.08 253.4 199.28 249.28 200 246C200.72 242.72 202.48 239.48 204 237.2C205.52 234.92 207.2 233.52 209.2 232.4C211.2 231.28 213.08 230.4 216 230.4ZM217.6 240.4C219.6 239.92 223.08 239.92 224.8 241.2C226.52 242.48 227.32 245 228 248C228.68 251 228.28 256.28 228.8 259.2C229.32 262.12 230.52 263.2 231.2 265.6C231.880 268 233.2 272.12 232.8 273.6C232.4 275.08 230.52 274.92 228.8 274.4C227.08 273.88 224.4 271.92 222.4 270.4C220.4 268.88 218.4 267.2 216.8 265.2C215.2 263.2 213.88 260.72 212.8 258.4C211.72 256.08 210.4 253.6 210.4 251.2C210.4 248.8 211.6 245.8 212.8 244C214 242.2 215.6 240.88 217.6 240.4Z"/>
+</symbol></svg>
+<a class="skip" href="#main">К содержанию</a>
+<div class="env" aria-hidden="true"></div>
+
+<header class="nav" id="nav">
+  <a class="nav-brand" href="#top" aria-label="BLACK OIL, наверх"><svg class="logo-mark" viewBox="0 0 202 254" aria-hidden="true"><use href="#bo-mark"/></svg></a>
+  <nav class="nav-links" aria-label="Разделы сайта">
+    <a href="#menu">Меню</a>
+    <a href="#reviews">Отзывы</a>
+    <a href="#places">Адреса</a>
+  </nav>
+  <a class="btn btn-accent btn-sm nav-cta" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ</a>
+</header>
+
+<section class="hero" id="top" aria-label="BLACK OIL, кофейня в Семее">
+  <div class="stage" id="stage">
+    <div class="vwrap" aria-hidden="true">
+      <div class="poster"></div>
+      <div class="poster poster-end"></div>
+      <video id="hero-video" preload="none" muted playsinline disableremoteplayback tabindex="-1" aria-hidden="true"></video>
+    </div>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <div class="band b1" data-a="0" data-b="0.28">
+      <div class="bin">
+        <h1 class="h-hero" data-split="w">BLACK OIL</h1>
+        <p class="line" data-split="w">Утро начинается правильно.</p>
+      </div>
+    </div>
+
+    <div class="band b2" data-a="0.33" data-b="0.645" data-ramp="0.08">
+      <div class="bin">
+        <h2 class="h-band" data-split="w">День проходит со&nbsp;вкусом.</h2>
+        <p class="line" data-split="w">Кофе собственной обжарки. Завтраки, обеды, авторская кухня.</p>
+      </div>
+    </div>
+
+    <div class="band b3" data-a="0.70" data-b="1" data-ramp="0.13">
+      <div class="bin">
+        <h2 class="h-band" data-split="w" data-spread="0.3">Вечер остаётся в&nbsp;памяти.</h2>
+        <p class="line sub"><span class="soft" aria-hidden="true">Десерты собственного приготовления.</span><span class="sharp">Десерты собственного приготовления.</span></p>
+        <div class="ctas">
+          <a class="btn btn-accent" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ в WhatsApp</a>
+          <a class="btn btn-ghost" href="#menu">Открыть меню</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="loader" aria-hidden="true"><svg viewBox="0 0 48 48"><circle class="track" cx="24" cy="24" r="20" fill="none" stroke-width="3"/><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)"/></svg></div>
+    <div class="cue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div>
+  </div>
+
+  <div class="static-hero">
+    <div class="sh-bg" aria-hidden="true"></div>
+    <div class="sh-in">
+      <h1 class="h-hero">BLACK OIL</h1>
+      <p class="line">Кофе собственной обжарки. Завтраки, обеды, авторская кухня, десерты собственного приготовления.</p>
+      <div class="ctas">
+        <a class="btn btn-accent" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ в WhatsApp</a>
+        <a class="btn btn-ghost" href="#menu">Открыть меню</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<main id="main" tabindex="-1">
+  <section class="menu sec" id="menu" aria-labelledby="menu-h">
+    <div class="wrap">
+      <header class="sec-head" data-reveal>
+        <h2 class="h-sec" id="menu-h">Меню</h2>
+      </header>
+    </div>
+    <nav class="chips" aria-label="Разделы меню">
+      <div class="chips-in">
+        <a href="#m-zavtraki">Завтраки</a>
+        <a href="#m-detskoe">Детское меню</a>
+        <a href="#m-pasta">Паста Итальянская</a>
+        <a href="#m-supy">Супы</a>
+        <a href="#m-bliny">Блины и сэндвичи</a>
+        <a href="#m-salaty">Салаты</a>
+        <a href="#m-kruassany">Круассаны</a>
+        <a href="#m-goryachee">Горячие блюда</a>
+        <a href="#m-garniry">Гарниры</a>
+      </div>
+    </nav>
+    <div class="wrap menu-wrap">
+      <span class="menu-line" aria-hidden="true"><i></i></span>
+      <div class="menu-list" id="menu-list"><!--MENU:START-->
+<section class="msec" id="m-zavtraki" data-title="Завтраки" aria-labelledby="h-zavtraki">
+  <header class="msec-head"><h3 id="h-zavtraki">Завтраки</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_150" data-name="Английский завтрак (до 11:00)" data-price="3400">
+      <div class="dish-ph"><img src="assets/menu/dish_150.jpg" alt="Английский завтрак" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Английский завтрак</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Глазунья, колбаски, ветчина(халяль), фасоль, помидоры, огурцы, тосты</p>
+        <p class="kbju mono" aria-label="калории 453 ккал, белки 30,8 г, жиры 27,8 г, углеводы 19,4 г"><span><b>К</b>453</span><span><b>Б</b>30,8</span><span><b>Ж</b>27,8</span><span><b>У</b>19,4</span></p>
+        <p class="dish-al">Аллергены: яйца, горчица</p>
+        <div class="dish-foot"><span class="price mono">3 400 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Английский завтрак"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_151" data-name="Бразильский завтрак (до 11:00)" data-price="3400">
+      <div class="dish-ph"><img src="assets/menu/dish_151.jpg" alt="Бразильский завтрак" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Бразильский завтрак</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Скрэмбл, тортилья, фасоль с мясом, паприка, кукуруза, зелень</p>
+        <p class="kbju mono" aria-label="калории 644 ккал, белки 35,2 г, жиры 36,6 г, углеводы 39,7 г"><span><b>К</b>644</span><span><b>Б</b>35,2</span><span><b>Ж</b>36,6</span><span><b>У</b>39,7</span></p>
+        <p class="dish-al">Аллергены: яйца</p>
+        <div class="dish-foot"><span class="price mono">3 400 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Бразильский завтрак"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_152" data-name="Завтрак ПП (до 11:00)" data-price="3400">
+      <div class="dish-ph"><img src="assets/menu/dish_152.jpg" alt="Завтрак ПП" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Завтрак ПП</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Яйцо пашот, куриная грудка, огурцы, помидоры, зелень</p>
+        <p class="kbju mono" aria-label="калории 293 ккал, белки 32,3 г, жиры 9,8 г, углеводы 19,1 г"><span><b>К</b>293</span><span><b>Б</b>32,3</span><span><b>Ж</b>9,8</span><span><b>У</b>19,1</span></p>
+        <p class="dish-al">Аллергены: яйца</p>
+        <div class="dish-foot"><span class="price mono">3 400 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Завтрак ПП"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_153" data-name="Омлет с моцареллой и авокадо (до 11:00)" data-price="2300">
+      <div class="dish-ph"><img src="assets/menu/dish_153.jpg" alt="Омлет с моцареллой и авокадо" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Омлет с моцареллой и авокадо</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Яйца, авокадо, моцарелла, помидоры, огурцы, микс салата</p>
+        <p class="kbju mono" aria-label="калории 410 ккал, белки 27 г, жиры 31,2 г, углеводы 12 г"><span><b>К</b>410</span><span><b>Б</b>27</span><span><b>Ж</b>31,2</span><span><b>У</b>12</span></p>
+        <p class="dish-al">Аллергены: яйца, молоко</p>
+        <div class="dish-foot"><span class="price mono">2 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Омлет с моцареллой и авокадо"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_154" data-name="Омлет с лососем и моцареллой (до 11:00)" data-price="2600">
+      <div class="dish-ph"><img src="assets/menu/dish_154.jpg" alt="Омлет с лососем и моцареллой" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Омлет с лососем и моцареллой</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Яйца, лосось, моцарелла, помидоры, огурцы, микс салата</p>
+        <p class="kbju mono" aria-label="калории 410 ккал, белки 27 г, жиры 32 г, углеводы 7 г"><span><b>К</b>410</span><span><b>Б</b>27</span><span><b>Ж</b>32</span><span><b>У</b>7</span></p>
+        <p class="dish-al">Аллергены: яйца, рыба, молоко</p>
+        <div class="dish-foot"><span class="price mono">2 600 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Омлет с лососем и моцареллой"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_155" data-name="Омлет с ветчиной и сыром (до 11:00)" data-price="2300">
+      <div class="dish-ph"><img src="assets/menu/dish_155.jpg" alt="Омлет с ветчиной и сыром" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Омлет с ветчиной и сыром</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Яйца, ветчина, моцарелла, огурцы, помидоры, микс салата</p>
+        <p class="kbju mono" aria-label="калории 460 ккал, белки 28 г, жиры 37 г, углеводы 8,6 г"><span><b>К</b>460</span><span><b>Б</b>28</span><span><b>Ж</b>37</span><span><b>У</b>8,6</span></p>
+        <p class="dish-al">Аллергены: яйца, молоко</p>
+        <div class="dish-foot"><span class="price mono">2 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Омлет с ветчиной и сыром"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_156" data-name="Овсяная каша на кокосовом молоке (до 11:00)" data-price="1250">
+      <div class="dish-ph"><img src="assets/menu/dish_156.jpg" alt="Овсяная каша на кокосовом молоке" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Овсяная каша на кокосовом молоке</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Овсяные хлопья, кокосовое молоко, масло сливочное, тосты</p>
+        <p class="kbju mono" aria-label="калории 459 ккал, белки 13 г, жиры 27 г, углеводы 41 г"><span><b>К</b>459</span><span><b>Б</b>13</span><span><b>Ж</b>27</span><span><b>У</b>41</span></p>
+        <p class="dish-al">Аллергены: молоко</p>
+        <div class="dish-foot"><span class="price mono">1 250 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Овсяная каша на кокосовом молоке"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_157" data-name="Рисовая каша на кокосовом молоке (до 11:00)" data-price="1250">
+      <div class="dish-ph"><img src="assets/menu/dish_157.jpg" alt="Рисовая каша на кокосовом молоке" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Рисовая каша на кокосовом молоке</h4>
+        <p class="dish-tags"><span class="tag mono">до 11:00</span></p>
+        <p class="dish-desc">Рис, кокосовое молоко, масло сливочное, тостовый хлеб</p>
+        <p class="kbju mono" aria-label="калории 459 ккал, белки 13 г, жиры 29 г, углеводы 48 г"><span><b>К</b>459</span><span><b>Б</b>13</span><span><b>Ж</b>29</span><span><b>У</b>48</span></p>
+        <p class="dish-al">Аллергены: молоко</p>
+        <div class="dish-foot"><span class="price mono">1 250 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Рисовая каша на кокосовом молоке"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_158" data-name="Шакшука (All Day)" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_158.jpg" alt="Шакшука" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Шакшука</h4>
+        <p class="dish-tags"><span class="tag mono">All Day</span></p>
+        <p class="dish-desc">Яйца, помидоры, болгарский перец, специи, тостовый хлеб</p>
+        <p class="kbju mono" aria-label="калории 536 ккал, белки 9,1 г, жиры 44,9 г, углеводы 14,0 г"><span><b>К</b>536</span><span><b>Б</b>9,1</span><span><b>Ж</b>44,9</span><span><b>У</b>14,0</span></p>
+        <p class="dish-al">Аллергены: яйца</p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Шакшука"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_159" data-name="Сырники от шефа (All Day)" data-price="1650">
+      <div class="dish-ph"><img src="assets/menu/dish_159.jpg" alt="Сырники от шефа" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Сырники от шефа</h4>
+        <p class="dish-tags"><span class="tag mono">All Day</span></p>
+        <p class="dish-desc">Четыре сладких фирменных сырника с фруктами, подаются со сметаной или сгущенным молоком на выбор</p>
+        <p class="kbju mono" aria-label="калории 590 ккал, белки 27,2 г, жиры 31,1 г, углеводы 54,8 г"><span><b>К</b>590</span><span><b>Б</b>27,2</span><span><b>Ж</b>31,1</span><span><b>У</b>54,8</span></p>
+        <p class="dish-al">Аллергены: молоко</p>
+        <div class="dish-foot"><span class="price mono">1 650 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Сырники от шефа"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish dish--text" data-id="dish_18161" data-name="Каша овсяная с йогуртом" data-price="1250">
+      <div class="dish-body">
+        <h4 class="dish-name">Каша овсяная с йогуртом</h4>
+        <p class="dish-desc">Овсяные хлопья, кокосовое молоко, вишневое конфи, банан, йогурт</p>
+        <div class="dish-foot"><span class="price mono">1 250 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Каша овсяная с йогуртом"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-detskoe" data-title="Детское меню" aria-labelledby="h-detskoe">
+  <header class="msec-head"><h3 id="h-detskoe">Детское меню</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_3208" data-name="Детский суп с фрикадельками" data-price="800">
+      <div class="dish-ph"><img src="assets/menu/dish_3208.jpg" alt="Детский суп с фрикадельками" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Детский суп с фрикадельками</h4>
+        <p class="dish-desc">Легкий суп с мягкими фрикадельками и сладкими овощами</p>
+        <div class="dish-foot"><span class="price mono">800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Детский суп с фрикадельками"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3209" data-name="Макароны с фаршем" data-price="800">
+      <div class="dish-ph"><img src="assets/menu/dish_3209.jpg" alt="Макароны с фаршем" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Макароны с фаршем</h4>
+        <p class="dish-desc">Мягкие макароны с мясным фаршем и сыром</p>
+        <div class="dish-foot"><span class="price mono">800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Макароны с фаршем"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3210" data-name="Макароны с сыром" data-price="800">
+      <div class="dish-ph"><img src="assets/menu/dish_3210.jpg" alt="Макароны с сыром" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Макароны с сыром</h4>
+        <p class="dish-desc">Нежные макароны в мягком сырном соусе</p>
+        <div class="dish-foot"><span class="price mono">800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Макароны с сыром"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-pasta" data-title="Паста Итальянская" aria-labelledby="h-pasta">
+  <header class="msec-head"><h3 id="h-pasta">Паста Итальянская</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_160" data-name="Феттучини с уткой и цукини" data-price="3500">
+      <div class="dish-ph"><img src="assets/menu/dish_160.jpg" alt="Феттучини с уткой и цукини" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Феттучини с уткой и цукини</h4>
+        <p class="kbju mono" aria-label="калории 515 ккал, белки 16 г, жиры 21 г, углеводы 65 г"><span><b>К</b>515</span><span><b>Б</b>16</span><span><b>Ж</b>21</span><span><b>У</b>65</span></p>
+        <div class="dish-foot"><span class="price mono">3 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Феттучини с уткой и цукини"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_161" data-name="Феттучини с курицей и шампиньонами" data-price="3200">
+      <div class="dish-ph"><img src="assets/menu/dish_161.jpg" alt="Феттучини с курицей и шампиньонами" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Феттучини с курицей и шампиньонами</h4>
+        <p class="kbju mono" aria-label="калории 905,8 ккал, белки 52,4 г, жиры 51,9 г, углеводы 58,7 г"><span><b>К</b>905,8</span><span><b>Б</b>52,4</span><span><b>Ж</b>51,9</span><span><b>У</b>58,7</span></p>
+        <div class="dish-foot"><span class="price mono">3 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Феттучини с курицей и шампиньонами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_162" data-name="Тальятелле с морепродуктами (ПП)" data-price="3600">
+      <div class="dish-ph"><img src="assets/menu/dish_162.jpg" alt="Тальятелле с морепродуктами" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Тальятелле с морепродуктами</h4>
+        <p class="dish-tags"><span class="tag mono">ПП</span></p>
+        <p class="kbju mono" aria-label="калории 1004,5 ккал, белки 49,5 г, жиры 68,8 г, углеводы 38,9 г"><span><b>К</b>1004,5</span><span><b>Б</b>49,5</span><span><b>Ж</b>68,8</span><span><b>У</b>38,9</span></p>
+        <div class="dish-foot"><span class="price mono">3 600 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Тальятелле с морепродуктами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-supy" data-title="Супы" aria-labelledby="h-supy">
+  <header class="msec-head"><h3 id="h-supy">Супы</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_163" data-name="Тыквенный крем-суп" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_163.jpg" alt="Тыквенный крем-суп" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Тыквенный крем-суп</h4>
+        <p class="dish-desc">Тыква, семечки тыквенные, сливки, киноа, сухарики</p>
+        <p class="kbju mono" aria-label="калории 400 ккал, белки 6 г, жиры 25 г, углеводы 36 г"><span><b>К</b>400</span><span><b>Б</b>6</span><span><b>Ж</b>25</span><span><b>У</b>36</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Тыквенный крем-суп"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_164" data-name="Чечевичный крем-суп" data-price="1650">
+      <div class="dish-ph"><img src="assets/menu/dish_164.jpg" alt="Чечевичный крем-суп" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Чечевичный крем-суп</h4>
+        <p class="dish-desc">Чечевица, томаты, сливки, масло оливковое, сухарики</p>
+        <p class="kbju mono" aria-label="калории 515 ккал, белки 25 г, жиры 30 г, углеводы 56 г"><span><b>К</b>515</span><span><b>Б</b>25</span><span><b>Ж</b>30</span><span><b>У</b>56</span></p>
+        <div class="dish-foot"><span class="price mono">1 650 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Чечевичный крем-суп"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_165" data-name="Куриный суп &quot;Кальдо&quot; (ПП)" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_165.jpg" alt="Куриный суп «Кальдо»" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Куриный суп «Кальдо»</h4>
+        <p class="dish-tags"><span class="tag mono">ПП</span></p>
+        <p class="dish-desc">Курица, лапша гречневая, лайм, перепелиное яйцо</p>
+        <p class="kbju mono" aria-label="калории 285 ккал, белки 25 г, жиры 10 г, углеводы 25 г"><span><b>К</b>285</span><span><b>Б</b>25</span><span><b>Ж</b>10</span><span><b>У</b>25</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Куриный суп «Кальдо»"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_166" data-name="Том ям с курицей" data-price="2800">
+      <div class="dish-ph"><img src="assets/menu/dish_166.jpg" alt="Том ям с курицей" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Том ям с курицей</h4>
+        <p class="dish-desc">Куриное филе, чеснок, чили, помидоры, болгарский перец, специи, молоко кокосовое, лайм, рис припущенный, шампиньоны</p>
+        <p class="kbju mono" aria-label="калории 485 ккал, белки 25 г, жиры 20 г, углеводы 55 г"><span><b>К</b>485</span><span><b>Б</b>25</span><span><b>Ж</b>20</span><span><b>У</b>55</span></p>
+        <div class="dish-foot"><span class="price mono">2 800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Том ям с курицей"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_167" data-name="Том ям с морепродуктами" data-price="3500">
+      <div class="dish-ph"><img src="assets/menu/dish_167.jpg" alt="Том ям с морепродуктами" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Том ям с морепродуктами</h4>
+        <p class="dish-desc">Осьминоги, креветки, мидии, чеснок, чили, томаты, болгарский перец, специи, молоко кокосовое, зелень, лайм, шампиньоны, рис припущенный</p>
+        <p class="kbju mono" aria-label="калории 520 ккал, белки 30 г, жиры 20 г, углеводы 55 г"><span><b>К</b>520</span><span><b>Б</b>30</span><span><b>Ж</b>20</span><span><b>У</b>55</span></p>
+        <div class="dish-foot"><span class="price mono">3 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Том ям с морепродуктами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3215" data-name="Солянка" data-price="2300">
+      <div class="dish-ph"><img src="assets/menu/dish_3215.jpg" alt="Солянка" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Солянка</h4>
+        <p class="kbju mono" aria-label="калории 171 ккал, белки 10,6 г, жиры 12,4 г, углеводы 6 г"><span><b>К</b>171</span><span><b>Б</b>10,6</span><span><b>Ж</b>12,4</span><span><b>У</b>6</span></p>
+        <div class="dish-foot"><span class="price mono">2 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Солянка"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_6312" data-name="Рамен классический" data-price="2800">
+      <div class="dish-ph"><img src="assets/menu/dish_6312.jpg" alt="Рамен классический" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Рамен классический</h4>
+        <p class="dish-desc">Лапша, яйцо, лист нори, дайкон, копченая курица</p>
+        <p class="kbju mono" aria-label="калории 540 ккал, белки 31 г, жиры 14 г, углеводы 72 г"><span><b>К</b>540</span><span><b>Б</b>31</span><span><b>Ж</b>14</span><span><b>У</b>72</span></p>
+        <div class="dish-foot"><span class="price mono">2 800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Рамен классический"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_6315" data-name="Рамен сырный" data-price="3100">
+      <div class="dish-ph"><img src="assets/menu/dish_6315.jpg" alt="Рамен сырный" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Рамен сырный</h4>
+        <p class="dish-desc">Лапша, яйцо, лист нори, сыр, дайкон, копченая курица</p>
+        <p class="kbju mono" aria-label="калории 610 ккал, белки 35 г, жиры 20 г, углеводы 72 г"><span><b>К</b>610</span><span><b>Б</b>35</span><span><b>Ж</b>20</span><span><b>У</b>72</span></p>
+        <div class="dish-foot"><span class="price mono">3 100 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Рамен сырный"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_18163" data-name="Окрошка" data-price="1200">
+      <div class="dish-ph"><img src="assets/menu/dish_18163.jpg" alt="Окрошка" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Окрошка</h4>
+        <p class="dish-desc">Классическая окрошка</p>
+        <div class="dish-foot"><span class="price mono">1 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Окрошка"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-bliny" data-title="Блины и сэндвичи" aria-labelledby="h-bliny">
+  <header class="msec-head"><h3 id="h-bliny">Блины и сэндвичи</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_169" data-name="Сэндвич &quot;Крок мадам&quot;" data-price="1300">
+      <div class="dish-ph"><img src="assets/menu/dish_169.jpg" alt="Сэндвич «Крок мадам»" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Сэндвич «Крок мадам»</h4>
+        <p class="dish-desc">Тостовый хлеб, яйцо, ветчина(халяль), сыр, помидоры, зелень</p>
+        <p class="kbju mono" aria-label="калории 596 ккал, белки 16,5 г, жиры 56,6 г, углеводы 23,0 г"><span><b>К</b>596</span><span><b>Б</b>16,5</span><span><b>Ж</b>56,6</span><span><b>У</b>23,0</span></p>
+        <div class="dish-foot"><span class="price mono">1 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Сэндвич «Крок мадам»"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_170" data-name="Блины с ветчиной и грибами" data-price="2000">
+      <div class="dish-ph"><img src="assets/menu/dish_170.jpg" alt="Блины с ветчиной и грибами" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Блины с ветчиной и грибами</h4>
+        <p class="dish-desc">Три сытных блинчика с ветчиной (Халяль), грибами и помидорами</p>
+        <p class="kbju mono" aria-label="калории 570 ккал, белки 25 г, жиры 35 г, углеводы 35 г"><span><b>К</b>570</span><span><b>Б</b>25</span><span><b>Ж</b>35</span><span><b>У</b>35</span></p>
+        <div class="dish-foot"><span class="price mono">2 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Блины с ветчиной и грибами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_171" data-name="Блины с творогом и фруктами" data-price="1800">
+      <div class="dish-ph"><img src="assets/menu/dish_171.jpg" alt="Блины с творогом и фруктами" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Блины с творогом и фруктами</h4>
+        <p class="dish-desc">Три сытных блинчика со сгущенным молоком или сметаной на выбор</p>
+        <p class="kbju mono" aria-label="калории 485 ккал, белки 25 г, жиры 15 г, углеводы 65 г"><span><b>К</b>485</span><span><b>Б</b>25</span><span><b>Ж</b>15</span><span><b>У</b>65</span></p>
+        <div class="dish-foot"><span class="price mono">1 800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Блины с творогом и фруктами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_172" data-name="Блинчики классические" data-price="1350">
+      <div class="dish-ph"><img src="assets/menu/dish_172.jpg" alt="Блинчики классические" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Блинчики классические</h4>
+        <p class="dish-desc">Четыре блинчика со сгущенным молоком или сметной на выбор</p>
+        <p class="kbju mono" aria-label="калории 355,5 ккал, белки 13,5 г, жиры 6,3 г, углеводы 56,7 г"><span><b>К</b>355,5</span><span><b>Б</b>13,5</span><span><b>Ж</b>6,3</span><span><b>У</b>56,7</span></p>
+        <div class="dish-foot"><span class="price mono">1 350 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Блинчики классические"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_173" data-name="Клаб сэндвич с курицей" data-price="1200">
+      <div class="dish-ph"><img src="assets/menu/dish_173.jpg" alt="Клаб сэндвич с курицей" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Клаб сэндвич с курицей</h4>
+        <p class="dish-desc">Хлеб тостовый, куриное филе, сыр, помидоры, лист салата, специи</p>
+        <p class="kbju mono" aria-label="калории 435 ккал, белки 35 г, жиры 22 г, углеводы 25 г"><span><b>К</b>435</span><span><b>Б</b>35</span><span><b>Ж</b>22</span><span><b>У</b>25</span></p>
+        <div class="dish-foot"><span class="price mono">1 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Клаб сэндвич с курицей"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_174" data-name="Фирменный сэндвич" data-price="1000">
+      <div class="dish-ph"><img src="assets/menu/dish_174.jpg" alt="Фирменный сэндвич" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Фирменный сэндвич</h4>
+        <p class="dish-desc">Лаваш, сыр творожный, моцарелла, помидоры, куриное филе, соус</p>
+        <p class="kbju mono" aria-label="калории 466 ккал, белки 23,8 г, жиры 28,1 г, углеводы 28,5 г"><span><b>К</b>466</span><span><b>Б</b>23,8</span><span><b>Ж</b>28,1</span><span><b>У</b>28,5</span></p>
+        <div class="dish-foot"><span class="price mono">1 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Фирменный сэндвич"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_500" data-name="Тортилья с ветчиной и сыром" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_500.jpg" alt="Тортилья с ветчиной и сыром" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Тортилья с ветчиной и сыром</h4>
+        <p class="dish-desc">Тортилья кукурузная, соус, ветчина (халяль), сыр Чеддер, помидоры, огурцы</p>
+        <p class="kbju mono" aria-label="калории 462 ккал, белки 18 г, жиры 31 г, углеводы 30 г"><span><b>К</b>462</span><span><b>Б</b>18</span><span><b>Ж</b>31</span><span><b>У</b>30</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Тортилья с ветчиной и сыром"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3216" data-name="Онигири" data-price="800">
+      <div class="dish-ph"><img src="assets/menu/dish_3216.jpg" alt="Онигири" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Онигири</h4>
+        <p class="dish-desc">Лист нори, семга, рис, творожный сыр, огурцы</p>
+        <p class="kbju mono" aria-label="калории 640 ккал, белки 6,6 г, жиры 32 г, углеводы 84 г"><span><b>К</b>640</span><span><b>Б</b>6,6</span><span><b>Ж</b>32</span><span><b>У</b>84</span></p>
+        <div class="dish-foot"><span class="price mono">800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Онигири"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_20236" data-name="Бельгийские вафли" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_20236.jpg" alt="Бельгийские вафли" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Бельгийские вафли</h4>
+        <p class="dish-desc">Вафли, банан, шоколад, крем, ягоды</p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Бельгийские вафли"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-salaty" data-title="Салаты" aria-labelledby="h-salaty">
+  <header class="msec-head"><h3 id="h-salaty">Салаты</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_176" data-name="Цезарь с курицей" data-price="2500">
+      <div class="dish-ph"><img src="assets/menu/dish_176.jpg" alt="Цезарь с курицей" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Цезарь с курицей</h4>
+        <p class="kbju mono" aria-label="калории 520 ккал, белки 35 г, жиры 35 г, углеводы 20 г"><span><b>К</b>520</span><span><b>Б</b>35</span><span><b>Ж</b>35</span><span><b>У</b>20</span></p>
+        <div class="dish-foot"><span class="price mono">2 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Цезарь с курицей"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_177" data-name="Цезарь с утиной грудкой" data-price="2700">
+      <div class="dish-ph"><img src="assets/menu/dish_177.jpg" alt="Цезарь с утиной грудкой" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Цезарь с утиной грудкой</h4>
+        <div class="dish-foot"><span class="price mono">2 700 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Цезарь с утиной грудкой"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_178" data-name="Цезарь с креветками" data-price="3000">
+      <div class="dish-ph"><img src="assets/menu/dish_178.jpg" alt="Цезарь с креветками" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Цезарь с креветками</h4>
+        <p class="kbju mono" aria-label="калории 380 ккал, белки 22 г, жиры 27 г, углеводы 14 г"><span><b>К</b>380</span><span><b>Б</b>22</span><span><b>Ж</b>27</span><span><b>У</b>14</span></p>
+        <div class="dish-foot"><span class="price mono">3 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Цезарь с креветками"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_179" data-name="Салат греческий с красной рыбой" data-price="2500">
+      <div class="dish-ph"><img src="assets/menu/dish_179.jpg" alt="Салат греческий с красной рыбой" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Салат греческий с красной рыбой</h4>
+        <p class="dish-desc">Фета, болгарский перец, огурцы, лосось, маслины, зелень</p>
+        <div class="dish-foot"><span class="price mono">2 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Салат греческий с красной рыбой"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_180" data-name="Салат с уткой и соусом Хойсин" data-price="2200">
+      <div class="dish-ph"><img src="assets/menu/dish_180.jpg" alt="Салат с уткой и соусом Хойсин" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Салат с уткой и соусом Хойсин</h4>
+        <p class="dish-desc">Баклажаны в карамели, болгарский перец, огурцы, утиная грудка</p>
+        <p class="kbju mono" aria-label="калории 335 ккал, белки 25 г, жиры 18 г, углеводы 19 г"><span><b>К</b>335</span><span><b>Б</b>25</span><span><b>Ж</b>18</span><span><b>У</b>19</span></p>
+        <div class="dish-foot"><span class="price mono">2 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Салат с уткой и соусом Хойсин"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_181" data-name="Салат &quot;Россо&quot; (ПП)" data-price="1900">
+      <div class="dish-ph"><img src="assets/menu/dish_181.jpg" alt="Салат «Россо»" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Салат «Россо»</h4>
+        <p class="dish-tags"><span class="tag mono">ПП</span></p>
+        <p class="dish-desc">Салат с крем чизом из свеклы и яблока</p>
+        <p class="kbju mono" aria-label="калории 335 ккал, белки 5 г, жиры 22 г, углеводы 24 г"><span><b>К</b>335</span><span><b>Б</b>5</span><span><b>Ж</b>22</span><span><b>У</b>24</span></p>
+        <div class="dish-foot"><span class="price mono">1 900 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Салат «Россо»"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_182" data-name="Овощи гриль с тостом" data-price="2200">
+      <div class="dish-ph"><img src="assets/menu/dish_182.jpg" alt="Овощи гриль с тостом" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Овощи гриль с тостом</h4>
+        <div class="dish-foot"><span class="price mono">2 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Овощи гриль с тостом"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_183" data-name="Салат из томатов с креветками (ПП)" data-price="3300">
+      <div class="dish-ph"><img src="assets/menu/dish_183.jpg" alt="Салат из томатов с креветками" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Салат из томатов с креветками</h4>
+        <p class="dish-tags"><span class="tag mono">ПП</span></p>
+        <p class="kbju mono" aria-label="калории 480 ккал, белки 20 г, жиры 36 г, углеводы 22 г"><span><b>К</b>480</span><span><b>Б</b>20</span><span><b>Ж</b>36</span><span><b>У</b>22</span></p>
+        <div class="dish-foot"><span class="price mono">3 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Салат из томатов с креветками"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-kruassany" data-title="Круассаны" aria-labelledby="h-kruassany">
+  <header class="msec-head"><h3 id="h-kruassany">Круассаны</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_211" data-name="Круассан с красной рыбой" data-price="2500">
+      <div class="dish-ph"><img src="assets/menu/dish_211.jpg" alt="Круассан с красной рыбой" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Круассан с красной рыбой</h4>
+        <p class="dish-al">Аллергены: рыба</p>
+        <div class="dish-foot"><span class="price mono">2 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Круассан с красной рыбой"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_212" data-name="Круассан с курицей" data-price="2000">
+      <div class="dish-ph"><img src="assets/menu/dish_212.jpg" alt="Круассан с курицей" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Круассан с курицей</h4>
+        <div class="dish-foot"><span class="price mono">2 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Круассан с курицей"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-goryachee" data-title="Горячие блюда" aria-labelledby="h-goryachee">
+  <header class="msec-head"><h3 id="h-goryachee">Горячие блюда</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_184" data-name="Куриная грудка с сыром и шпинатом" data-price="2800">
+      <div class="dish-ph"><img src="assets/menu/dish_184.jpg" alt="Куриная грудка с сыром и шпинатом" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Куриная грудка с сыром и шпинатом</h4>
+        <p class="kbju mono" aria-label="калории 595,4 ккал, белки 48,8 г, жиры 34,8 г, углеводы 19,8 г"><span><b>К</b>595,4</span><span><b>Б</b>48,8</span><span><b>Ж</b>34,8</span><span><b>У</b>19,8</span></p>
+        <div class="dish-foot"><span class="price mono">2 800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Куриная грудка с сыром и шпинатом"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_187" data-name="Медальоны из индейки с киноа и манго" data-price="3800">
+      <div class="dish-ph"><img src="assets/menu/dish_187.jpg" alt="Медальоны из индейки с киноа и манго" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Медальоны из индейки с киноа и манго</h4>
+        <p class="kbju mono" aria-label="калории 1027,8 ккал, белки 42,4 г, жиры 75,2 г, углеводы 51,3 г"><span><b>К</b>1027,8</span><span><b>Б</b>42,4</span><span><b>Ж</b>75,2</span><span><b>У</b>51,3</span></p>
+        <div class="dish-foot"><span class="price mono">3 800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Медальоны из индейки с киноа и манго"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_188" data-name="Каре ягненка с соусом из сельдерея" data-price="3900">
+      <div class="dish-ph"><img src="assets/menu/dish_188.jpg" alt="Каре ягненка с соусом из сельдерея" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Каре ягненка с соусом из сельдерея</h4>
+        <p class="kbju mono" aria-label="калории 782,6 ккал, белки 42,8 г, жиры 62,8 г, углеводы 14,8 г"><span><b>К</b>782,6</span><span><b>Б</b>42,8</span><span><b>Ж</b>62,8</span><span><b>У</b>14,8</span></p>
+        <div class="dish-foot"><span class="price mono">3 900 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Каре ягненка с соусом из сельдерея"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_189" data-name="Боул с курицей и бобами эдамаме" data-price="2000">
+      <div class="dish-ph"><img src="assets/menu/dish_189.jpg" alt="Боул с курицей и бобами эдамаме" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Боул с курицей и бобами эдамаме</h4>
+        <p class="kbju mono" aria-label="калории 615,4 ккал, белки 36,8 г, жиры 30,5 г, углеводы 50,9 г"><span><b>К</b>615,4</span><span><b>Б</b>36,8</span><span><b>Ж</b>30,5</span><span><b>У</b>50,9</span></p>
+        <div class="dish-foot"><span class="price mono">2 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Боул с курицей и бобами эдамаме"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_190" data-name="Боул с курицей, киноа и кускусом" data-price="2100">
+      <div class="dish-ph"><img src="assets/menu/dish_190.jpg" alt="Боул с курицей, киноа и кускусом" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Боул с курицей, киноа и кускусом</h4>
+        <div class="dish-foot"><span class="price mono">2 100 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Боул с курицей, киноа и кускусом"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_191" data-name="Баранина по - Сычуаньски" data-price="3700">
+      <div class="dish-ph"><img src="assets/menu/dish_191.jpg" alt="Баранина по - Сычуаньски" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Баранина по - Сычуаньски</h4>
+        <p class="kbju mono" aria-label="калории 635 ккал, белки 54 г, жиры 44 г, углеводы 22 г"><span><b>К</b>635</span><span><b>Б</b>54</span><span><b>Ж</b>44</span><span><b>У</b>22</span></p>
+        <div class="dish-foot"><span class="price mono">3 700 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Баранина по - Сычуаньски"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3211" data-name="Стейк из семги" data-price="3990">
+      <div class="dish-ph"><img src="assets/menu/dish_3211.jpg" alt="Стейк из семги" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Стейк из семги</h4>
+        <p class="dish-desc">Стейк из семги, лимон, брокколи, гарнир на выбор</p>
+        <p class="kbju mono" aria-label="калории 532 ккал, белки 50,1 г, жиры 31,9 г, углеводы 5,9 г"><span><b>К</b>532</span><span><b>Б</b>50,1</span><span><b>Ж</b>31,9</span><span><b>У</b>5,9</span></p>
+        <div class="dish-foot"><span class="price mono">3 990 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Стейк из семги"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3212" data-name="Курица в кисло-сладком соусе" data-price="2500">
+      <div class="dish-ph"><img src="assets/menu/dish_3212.jpg" alt="Курица в кисло-сладком соусе" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Курица в кисло-сладком соусе</h4>
+        <p class="dish-desc">Куриная грудка, овощи, рис, кисло-сладкий соус</p>
+        <p class="kbju mono" aria-label="калории 742 ккал, белки 27,3 г, жиры 40,8 г, углеводы 63,4 г"><span><b>К</b>742</span><span><b>Б</b>27,3</span><span><b>Ж</b>40,8</span><span><b>У</b>63,4</span></p>
+        <div class="dish-foot"><span class="price mono">2 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Курица в кисло-сладком соусе"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_18155" data-name="Томлёная говядина в соусе демиглас" data-price="3600">
+      <div class="dish-ph"><img src="assets/menu/dish_18155.jpg" alt="Томлёная говядина в соусе демиглас" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Томлёная говядина в соусе демиглас</h4>
+        <p class="dish-desc">Говядина с картофельным пюре с соусом демиглас</p>
+        <div class="dish-foot"><span class="price mono">3 600 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Томлёная говядина в соусе демиглас"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_18162" data-name="Пельмени" data-price="2300">
+      <div class="dish-ph"><img src="assets/menu/dish_18162.jpg" alt="Пельмени" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Пельмени</h4>
+        <p class="dish-desc">Фарш говяжий, лук, зелень, подается со сметаной</p>
+        <div class="dish-foot"><span class="price mono">2 300 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Пельмени"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+
+<section class="msec" id="m-garniry" data-title="Гарниры" aria-labelledby="h-garniry">
+  <header class="msec-head"><h3 id="h-garniry">Гарниры</h3><span class="pour" aria-hidden="true"><i></i></span></header>
+  <div class="dishes">
+    <article class="dish" data-id="dish_192" data-name="Рис припущенный" data-price="800">
+      <div class="dish-ph"><img src="assets/menu/dish_192.jpg" alt="Рис припущенный" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Рис припущенный</h4>
+        <p class="kbju mono" aria-label="калории 364,2 ккал, белки 4,8 г, жиры 13,3 г, углеводы 56,2 г"><span><b>К</b>364,2</span><span><b>Б</b>4,8</span><span><b>Ж</b>13,3</span><span><b>У</b>56,2</span></p>
+        <div class="dish-foot"><span class="price mono">800 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Рис припущенный"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish dish--text" data-id="dish_193" data-name="Овощи гриль" data-price="1500">
+      <div class="dish-body">
+        <h4 class="dish-name">Овощи гриль</h4>
+        <p class="kbju mono" aria-label="калории 228,7 ккал, белки 5,47 г, жиры 2,71 г, углеводы 46,27 г"><span><b>К</b>228,7</span><span><b>Б</b>5,47</span><span><b>Ж</b>2,71</span><span><b>У</b>46,27</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Овощи гриль"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_194" data-name="Картофельные дольки" data-price="1500">
+      <div class="dish-ph"><img src="assets/menu/dish_194.jpg" alt="Картофельные дольки" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Картофельные дольки</h4>
+        <p class="kbju mono" aria-label="калории 208,72 ккал, белки 3,66 г, жиры 8,43 г, углеводы 29,07 г"><span><b>К</b>208,72</span><span><b>Б</b>3,66</span><span><b>Ж</b>8,43</span><span><b>У</b>29,07</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Картофельные дольки"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish dish--text" data-id="dish_195" data-name="Овощи на пару" data-price="1500">
+      <div class="dish-body">
+        <h4 class="dish-name">Овощи на пару</h4>
+        <p class="kbju mono" aria-label="калории 106 ккал, белки 1,8 г, жиры 8,7 г, углеводы 4,8 г"><span><b>К</b>106</span><span><b>Б</b>1,8</span><span><b>Ж</b>8,7</span><span><b>У</b>4,8</span></p>
+        <div class="dish-foot"><span class="price mono">1 500 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Овощи на пару"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish dish--text" data-id="dish_3213" data-name="Рис с овощами" data-price="1000">
+      <div class="dish-body">
+        <h4 class="dish-name">Рис с овощами</h4>
+        <p class="kbju mono" aria-label="калории 196 ккал, жиры 5,9 г, углеводы 31,2 г"><span><b>К</b>196</span><span><b>Ж</b>5,9</span><span><b>У</b>31,2</span></p>
+        <div class="dish-foot"><span class="price mono">1 000 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Рис с овощами"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+    <article class="dish" data-id="dish_3214" data-name="Картофель фри" data-price="1200">
+      <div class="dish-ph"><img src="assets/menu/dish_3214.jpg" alt="Картофель фри" loading="lazy" decoding="async"></div>
+      <div class="dish-body">
+        <h4 class="dish-name">Картофель фри</h4>
+        <p class="kbju mono" aria-label="калории 640 ккал, белки 6,6 г, жиры 32 г, углеводы 84 г"><span><b>К</b>640</span><span><b>Б</b>6,6</span><span><b>Ж</b>32</span><span><b>У</b>84</span></p>
+        <div class="dish-foot"><span class="price mono">1 200 ₸</span><button class="add" type="button" aria-label="Добавить в предзаказ: Картофель фри"><span aria-hidden="true">+</span></button></div>
+      </div>
+    </article>
+  </div>
+</section>
+<!--MENU:END--></div>
+    </div>
+  </section>
+
+  <section class="reviews sec dark" id="reviews" aria-labelledby="rev-h">
+    <div class="motes" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+    <div class="wrap">
+      <header data-reveal>
+        <h2 class="h-sec" id="rev-h">Что говорят гости</h2>
+      </header>
+      <div class="quotes" data-quotes>
+        <figure class="q"><blockquote><p>«Самое любимое кофе в Семей»</p></blockquote><figcaption>Гость, 2ГИС</figcaption></figure>
+        <figure class="q"><blockquote><p>«…за столько лет качество кофе, кухни и обслуживания не меняется!»</p></blockquote><figcaption>Гость, 2ГИС</figcaption></figure>
+        <figure class="q"><blockquote><p>«очень спокойная атмосфера, музыка отдельная любовь»</p></blockquote><figcaption>Гость, 2ГИС</figcaption></figure>
+        <figure class="q"><blockquote><p>«Очень вкусный кофе. Хороший, вежливый персонал. Чисто, уютно»</p></blockquote><figcaption>Гость, 2ГИС</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="places sec" id="places" aria-labelledby="pl-h">
+    <div class="wrap">
+      <h2 class="h-sec" id="pl-h" data-reveal>Две точки в&nbsp;Семее</h2>
+      <div class="pl-grid">
+        <article class="pl" data-reveal>
+          <span class="pl-num" aria-hidden="true">58</span>
+          <h3>Магжана Жумабаева, 58</h3>
+          <p class="pl-sub">ЖК Керуен</p>
+          <p class="pl-hours mono">Каждый день с 07:45 до 23:15</p>
+          <p class="pl-am"><span>Бесплатный Wi-Fi</span><span>Можно с ноутбуком</span><span>Детское меню</span><span>Настольные игры</span></p>
+          <a class="btn btn-line" href="https://2gis.kz/semej/firm/70000001060269531" target="_blank" rel="noopener">Маршрут в 2ГИС</a>
+        </article>
+        <article class="pl" data-reveal>
+          <span class="pl-num" aria-hidden="true">54</span>
+          <h3>Проспект Шакарима, 54</h3>
+          <p class="pl-hours mono">Пн-Сб с 08:00 до 22:00</p>
+          <p class="pl-hours mono">Воскресенье выходной</p>
+          <a class="btn btn-line" href="https://2gis.kz/semej/firm/70000001113561415" target="_blank" rel="noopener">Маршрут в 2ГИС</a>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq sec" id="faq" aria-labelledby="faq-h">
+    <div class="wrap faq-grid">
+      <div class="faq-h" data-reveal>
+        <h2 class="h-sec" id="faq-h">Вопросы</h2>
+        <svg viewBox="0 0 34 46" aria-hidden="true"><path d="M11 44c-7-9 7-14 0-23s6-13 0-20"/><path d="M23 44c-7-9 7-14 0-23s6-13 0-20"/></svg>
+      </div>
+      <div data-reveal>
+        <details>
+          <summary>Как сделать предзаказ?</summary>
+          <p>Напишите в WhatsApp на +7 700 416 17 73. Можно собрать заказ прямо в меню на этом сайте.</p>
+        </details>
+        <details>
+          <summary>Можно поработать с ноутбуком?</summary>
+          <p>Да, на Жумабаева, 58 есть бесплатный Wi-Fi.</p>
+        </details>
+        <details>
+          <summary>Есть детское меню?</summary>
+          <p>Да, отдельный раздел в меню.</p>
+        </details>
+        <details>
+          <summary>Как оплатить?</summary>
+          <p>Картой, наличными или по QR. На Жумабаева, 58 ещё и переводом.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="final" id="order" aria-labelledby="fin-h">
+    <div class="fin-media" aria-hidden="true"><img src="assets/hero-ending.jpg" alt="" loading="lazy" decoding="async"></div>
+    <div class="fin-in">
+      <svg class="steam" viewBox="0 0 90 60" aria-hidden="true"><path d="M25 58c-8-10 8-15 0-26s7-15 0-30"/><path d="M45 58c-8-10 8-15 0-26s7-15 0-30"/><path d="M65 58c-8-10 8-15 0-26s7-15 0-30"/></svg>
+      <h2 class="h-sec" id="fin-h">Закажите заранее.</h2>
+      <p>Предзаказы принимаем по номеру <a href="tel:+77004161773">+7 700 416 17 73</a>.</p>
+      <div class="ctas">
+        <a class="btn btn-accent" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ в WhatsApp</a>
+        <a class="btn btn-ghost" href="tel:+77004161773">Позвонить</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <p class="foot-brand"><svg class="logo-mark" viewBox="0 0 202 254" aria-hidden="true"><use href="#bo-mark"/></svg>BLACK OIL</p>
+    <ul class="foot-social">
+      <li><a href="https://2gis.kz/semej/firm/70000001060269531" target="_blank" rel="noopener" aria-label="BLACK OIL в 2ГИС"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21.3s-6.5-6-6.5-11.1a6.5 6.5 0 0 1 13 0c0 5.1-6.5 11.1-6.5 11.1z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><circle cx="12" cy="10.2" r="2.4" fill="none" stroke="currentColor" stroke-width="1.8"/></svg></a></li>
+      <li><a href="https://instagram.com/black.oil.semey" target="_blank" rel="noopener" aria-label="Instagram @black.oil.semey"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.2" y="3.2" width="17.6" height="17.6" rx="5.2" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4.1" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.3" cy="6.7" r="1.15" fill="currentColor"/></svg></a></li>
+      <li><a data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener" aria-label="Написать в WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4.55 15.9A8.6 8.6 0 1 1 9.06 19.68L3.4 20.6z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/><path d="M9.2 7.6c.3-.1.6 0 .8.3l.9 1.6c.1.3.1.6-.1.8l-.6.6c.5 1.1 1.4 2 2.5 2.5l.6-.6c.2-.2.5-.3.8-.1l1.6.9c.3.2.4.5.3.8-.3 1-1.2 1.6-2.2 1.5-3-.4-5.4-2.8-5.8-5.8-.1-1 .5-1.9 1.2-2.5z" fill="currentColor"/></svg></a></li>
+    </ul>
+    <small>© 2026</small>
+  </div>
+</footer>
+
+<div class="cupring" id="cupring">
+  <nav class="cr-panel" id="cr-panel" aria-label="Разделы меню" hidden>
+    <p class="cr-title">Меню</p>
+    <ul id="cr-list"></ul>
+  </nav>
+  <button class="cr-btn" type="button" aria-expanded="false" aria-controls="cr-panel" aria-label="Разделы меню">
+    <svg class="cr-ring" viewBox="0 0 62 62" aria-hidden="true"><circle class="cr-track" cx="31" cy="31" r="28"/><circle class="cr-fill" cx="31" cy="31" r="28" pathLength="100"/></svg>
+    <svg class="logo-mark cr-mark" viewBox="0 0 202 254" aria-hidden="true"><use href="#bo-mark"/></svg>
+  </button>
+</div>
+
+<div class="orderbar" id="orderbar">
+  <button class="ob-btn" type="button" id="ob-btn"><span class="ob-label">Ваш предзаказ</span><span class="ob-count mono" id="ob-count">0</span><span class="ob-sum mono" id="ob-sum">0 ₸</span></button>
+</div>
+<p class="sr-only" aria-live="polite" id="live"></p>
+
+<dialog class="sheet" id="sheet" aria-labelledby="sheet-h">
+  <div class="sheet-in">
+    <div class="sheet-head"><h2 id="sheet-h">Ваш предзаказ</h2><button class="x" type="button" data-close aria-label="Закрыть">×</button></div>
+    <ul class="sheet-list" id="sheet-list"></ul>
+    <p class="sheet-sum"><span>Сумма по меню</span><b class="mono" id="sheet-sum">0 ₸</b></p>
+    <a class="btn btn-accent btn-wide" id="sheet-wa" href="https://wa.me/77004161773" target="_blank" rel="noopener">Продолжить в WhatsApp</a>
+    <button class="btn-text" type="button" id="sheet-clear">Очистить</button>
+  </div>
+</dialog>
+
+<script>
+(() => {
+'use strict';
+const d = document, root = d.documentElement;
+root.classList.add('js');
+const $ = (s, c = d) => c.querySelector(s);
+const $$ = (s, c = d) => [...c.querySelectorAll(s)];
+const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const smooth = (p, e0, e1) => { const t = clamp((p - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+const rng = seed => { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; };
+const onMQ = (m, fn) => m.addEventListener ? m.addEventListener('change', fn) : m.addListener(fn);
+const RM = matchMedia('(prefers-reduced-motion: reduce)');
+
+const PHONE = '77004161773';
+const WA = 'https://wa.me/' + PHONE + '?text=';
+const GREET = 'Здравствуйте! Хочу сделать предзаказ.';
+
+/* ---------- split headline text once, seeded so it is identical on every load ---------- */
+function split(el, mode, seed, spread) {
+  const text = el.textContent.trim().replace(/[ \t\r\n]+/g, ' ');   /* a no-break space keeps two words together */
+  const r = rng(seed);
+  el.textContent = '';
+  const sr = d.createElement('span'); sr.className = 'sr-only'; sr.textContent = text;
+  const vis = d.createElement('span'); vis.className = 'split'; vis.setAttribute('aria-hidden', 'true');
+  const words = text.split(' ');
+  const total = text.replace(/ /g, '').length;
+  let ci = 0;
+  words.forEach((w, wi) => {
+    const ws = d.createElement('span'); ws.className = 'w';
+    ws.style.setProperty('--th', (wi / Math.max(1, words.length) * spread + r() * 0.05).toFixed(3));
+    if (mode === 'c') {
+      for (const ch of w) {
+        const cs = d.createElement('span'); cs.className = 'c'; cs.textContent = ch;
+        cs.style.setProperty('--th', (ci / total * 0.55 + r() * 0.06).toFixed(3));
+        ci++; ws.appendChild(cs);
+      }
+    } else ws.textContent = w;
+    vis.appendChild(ws);
+    if (wi < words.length - 1) vis.appendChild(d.createTextNode(' '));
+  });
+  el.append(sr, vis);
+}
+$$('[data-split]').forEach((el, i) => split(el, el.dataset.split, 101 + i * 17, +el.dataset.spread || 0.45));
+
+/* ---------- WhatsApp links carry a greeting ---------- */
+$$('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(GREET); });
+
+/* ---------- hero scrub ---------- */
+const hero = $('#top'), stage = $('#stage'), video = $('#hero-video');
+const loader = $('.loader'), posters = $$('.poster');
+const VIDEO_URL = 'assets/hero-scrub.mp4';
+const VIDEO_BYTES = 1918000;   /* real byte size, the fallback when Content-Length is missing */
+const POSTER = 'assets/hero-poster.jpg', ENDING = 'assets/hero-ending.jpg';
+let target = 0, shown = 0, rafId = null, lastTick = 0, heroOnScreen = true, scrubOn = false, inited = false;
+let seekBusy = false, pendingTime = null, loadK = 0, late = null, pastCue = null, vxLast = null;
+/* recovery state: phones park a paused video's decoder after a while, and then a seek can hang
+   or the element can error. We keep the downloaded file and bring the film back instead of freezing. */
+let heroBlob = null, heroURL = null, reviving = false, reviveTimer = 0, seekTimer = 0, stuckCount = 0, errCount = 0;
+
+function requestSeek(t, force) {
+  const dur = video.duration;
+  if (!dur || !isFinite(dur) || reviving) return;
+  t = clamp(t, 0, dur - 0.04);
+  if (seekBusy) { pendingTime = t; return; }
+  if (!force && Math.abs(video.currentTime - t) < 0.001) return;
+  seekBusy = true;
+  clearTimeout(seekTimer);
+  seekTimer = setTimeout(onSeekStuck, 900);
+  video.currentTime = t;
+}
+/* a seek that never reports back: let go of it and ask again; twice in a row means the decoder is gone */
+function onSeekStuck() {
+  if (!seekBusy) return;
+  seekBusy = false;
+  pendingTime = null;
+  if (!heroOnScreen || d.hidden) { stuckCount = 0; return; }   /* off screen: wake it when it comes back */
+  if (++stuckCount >= 2) { reviveVideo(); return; }
+  requestSeek(shown * video.duration, true);
+}
+video.addEventListener('seeked', () => {
+  seekBusy = false;
+  stuckCount = 0;
+  errCount = 0;
+  clearTimeout(seekTimer);
+  if (pendingTime !== null) { const t = pendingTime; pendingTime = null; requestSeek(t); }
+});
+video.addEventListener('error', () => {
+  seekBusy = false; pendingTime = null; reviving = false;
+  clearTimeout(seekTimer); clearTimeout(reviveTimer);
+  if (heroBlob && errCount < 3) { errCount++; setTimeout(reviveVideo, 300); }
+  else failVideo();
+});
+
+/* first frame shown and decoder warmed (play, then pause at once), then jump to where the page is */
+function primeVideo() {
+  const ready = () => {
+    video.pause();
+    reviving = false;
+    clearTimeout(reviveTimer);
+    stage.classList.remove('video-failed');
+    stage.classList.add('video-ready');
+    requestSeek(heroProgress() * video.duration, true);
+  };
+  const p = video.play();
+  if (p && p.then) p.then(ready, ready); else ready();
+}
+function attachVideo() {
+  if (heroURL) URL.revokeObjectURL(heroURL);
+  heroURL = URL.createObjectURL(heroBlob);
+  video.removeEventListener('canplay', primeVideo);
+  video.addEventListener('canplay', primeVideo, { once: true });
+  video.src = heroURL;
+  video.load();
+}
+/* reload the film from the copy already in memory: no new download */
+function reviveVideo() {
+  if (reviving || !heroBlob) return;
+  reviving = true;
+  seekBusy = false; pendingTime = null; stuckCount = 0;
+  clearTimeout(seekTimer);
+  clearTimeout(reviveTimer);
+  reviveTimer = setTimeout(() => {
+    if (!reviving) return;
+    reviving = false;
+    if (++errCount > 3) failVideo();
+  }, 5000);
+  attachVideo();
+}
+/* the hero comes back into view or the tab comes back: make sure the frame on screen matches the scroll */
+function wakeVideo() {
+  if (!scrubOn || !heroBlob || reviving) return;
+  if (video.error || video.readyState < 2 || !isFinite(video.duration)) { reviveVideo(); return; }
+  seekBusy = false; pendingTime = null; stuckCount = 0;
+  clearTimeout(seekTimer);
+  requestSeek(heroProgress() * video.duration, true);
+}
+
+function heroProgress() {
+  const range = hero.offsetHeight - stage.offsetHeight;
+  if (range <= 0) return 0;
+  return clamp(-hero.getBoundingClientRect().top / range, 0, 1);
+}
+
+const bands = $$('.band').map((el, i, a) => ({
+  el, a: +el.dataset.a, b: +el.dataset.b, ramp: +el.dataset.ramp || 0,
+  first: i === 0, last: i === a.length - 1, op: -1, k: -1, on: null
+}));
+function updateCaptions(p) {
+  for (const B of bands) {
+    const f = Math.min(0.04, (B.b - B.a) / 3);
+    const op = (B.first ? 1 : smooth(p, B.a, B.a + f)) * (B.last ? 1 : 1 - smooth(p, B.b - f, B.b));
+    let k = clamp((p - B.a) / (B.ramp || Math.min(0.06, (B.b - B.a) * 0.35)), 0, 1);
+    if (B.first) k = Math.max(k, loadK);
+    if (Math.abs(op - B.op) > 0.004 || (op !== B.op && (op === 0 || op === 1))) { B.op = op; B.el.style.opacity = op.toFixed(3); }
+    if (Math.abs(k - B.k) > 0.008 || (k !== B.k && (k === 0 || k === 1))) { B.k = k; B.el.style.setProperty('--k', k.toFixed(3)); }
+    const on = op > 0.5;
+    if (on !== B.on) { B.on = on; B.el.classList.toggle('on', on); }
+  }
+  /* film framing: portafilter and stream centred, then a slow drift right as the cup settles */
+  const vx = -0.08 + 0.28 * smooth(p, 0.55, 0.92);
+  if (Math.abs(vx - vxLast) > 0.0006 || (vx !== vxLast && (p === 0 || p === 1))) { vxLast = vx; stage.style.setProperty('--vx', vx.toFixed(4)); }
+  const l = p > 0.5;
+  if (l !== late) { late = l; stage.classList.toggle('late', l); }
+  const pc = p > 0.04;
+  if (pc !== pastCue) { pastCue = pc; stage.classList.toggle('past-cue', pc); }
+}
+
+function tick(now) {
+  const dt = Math.min(100, now - (lastTick || now));
+  lastTick = now;
+  shown += (target - shown) * (1 - Math.pow(1 - 0.16, dt / 16.667));
+  if (Math.abs(target - shown) < 0.0005) { shown = target; rafId = null; lastTick = 0; }
+  else rafId = requestAnimationFrame(tick);
+  if (video.duration) requestSeek(shown * video.duration);
+  updateCaptions(shown);
+}
+function onScroll() {
+  target = heroProgress();
+  if (rafId === null && heroOnScreen && scrubOn) rafId = requestAnimationFrame(tick);
+}
+new IntersectionObserver(es => {
+  const was = heroOnScreen;
+  heroOnScreen = es[0].isIntersecting;
+  if (heroOnScreen) { if (!was) wakeVideo(); onScroll(); }
+}).observe(hero);
+d.addEventListener('visibilitychange', () => { if (!d.hidden && heroOnScreen) wakeVideo(); });
+addEventListener('pageshow', e => { if (e.persisted && heroOnScreen) wakeVideo(); });
+
+function runLoadRamp() {
+  if (RM.matches) { loadK = 1; return; }
+  const t0 = performance.now() + 250;
+  const step = now => {
+    const t = clamp((now - t0) / 1500, 0, 1);
+    loadK = 1 - Math.pow(1 - t, 3);
+    if (scrubOn) updateCaptions(shown);
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function initHeroOnce() {
+  if (inited) return;
+  inited = true;
+  posters[0].style.backgroundImage = "url('" + POSTER + "')";
+  let started = false;
+  const start = () => { if (started) return; started = true; loadHeroBlob().catch(failVideo); };
+  const img = new Image();
+  img.onload = start; img.onerror = start; img.src = POSTER;
+  setTimeout(start, 4000);
+  runLoadRamp();
+}
+
+async function loadHeroBlob() {
+  const ctrl = new AbortController();
+  let watchdog = setTimeout(() => ctrl.abort(), 20000);
+  const res = await fetch(VIDEO_URL, { priority: 'low', signal: ctrl.signal });
+  if (!res.ok) throw new Error('video ' + res.status);
+  const total = Number(res.headers.get('Content-Length')) || VIDEO_BYTES || 1;
+  let blob;
+  if (res.body && res.body.getReader) {
+    const reader = res.body.getReader();
+    const chunks = [];
+    let got = 0, lastRing = 0;
+    for (;;) {
+      const { done, value } = await reader.read();
+      if (done) break;
+      clearTimeout(watchdog);
+      watchdog = setTimeout(() => ctrl.abort(), 20000);
+      chunks.push(value);
+      got += value.length;
+      const frac = Math.min(1, got / total);
+      const now = performance.now();
+      if (now - lastRing > 100 || frac === 1) { lastRing = now; loader.style.setProperty('--ld', Math.round(126 * (1 - frac))); }
+    }
+    blob = new Blob(chunks, { type: 'video/mp4' });
+  } else {
+    blob = await res.blob();
+  }
+  clearTimeout(watchdog);
+  loader.style.setProperty('--ld', 0);
+  heroBlob = blob;
+  attachVideo();
+}
+
+function failVideo() {
+  if (stage.classList.contains('video-failed')) return;
+  stage.classList.add('video-failed');
+  posters[1].style.backgroundImage = "url('" + ENDING + "')";
+}
+
+const GATES = [
+  '(prefers-reduced-motion: reduce)',
+  '(orientation: landscape) and (pointer: coarse) and (max-height: 560px)'
+];
+const MQLS = GATES.map(q => matchMedia(q));
+function enableScrub() {
+  if (scrubOn) return;
+  scrubOn = true;
+  initHeroOnce();
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+  bands.forEach(b => { b.op = -1; b.k = -1; b.on = null; });
+  late = null; pastCue = null; vxLast = null;
+  unpinFinalStates();
+  target = shown = heroProgress();
+  updateCaptions(shown);
+  onScroll();
+  if (video.duration) requestSeek(shown * video.duration);
+}
+function disableScrub() {
+  if (!scrubOn) return;
+  scrubOn = false;
+  removeEventListener('scroll', onScroll);
+  removeEventListener('resize', onScroll);
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; lastTick = 0; }
+}
+function applyHeroMode() {
+  if (MQLS.some(m => m.matches)) disableScrub(); else enableScrub();
+}
+MQLS.forEach(m => onMQ(m, applyHeroMode));
+
+/* ---------- reduced motion, live in both directions ---------- */
+function pinToFinalStates() {
+  root.classList.add('pinned');
+  $$('[data-reveal],[data-quotes],.msec').forEach(el => el.classList.add('in', 'done'));
+}
+function unpinFinalStates() {
+  root.classList.remove('pinned');
+  mpLast = -1;
+  queuePage();
+}
+onMQ(RM, e => { if (e.matches) pinToFinalStates(); else applyHeroMode(); });
+
+/* ---------- entrances and living elements ---------- */
+const rio = new IntersectionObserver(es => es.forEach(e => {
+  if (!e.isIntersecting) return;
+  const el = e.target;
+  el.classList.add('in');
+  rio.unobserve(el);
+  setTimeout(() => el.classList.add('done'), 1500);
+}), { rootMargin: '0px 0px -10% 0px', threshold: 0.01 });
+$$('[data-reveal],[data-quotes],.msec').forEach(el => rio.observe(el));
+
+const lio = new IntersectionObserver(es => es.forEach(e => e.target.classList.toggle('live', e.isIntersecting)));
+$$('.sec,.final').forEach(el => lio.observe(el));
+d.addEventListener('visibilitychange', () => d.body.classList.toggle('paused', d.hidden));
+
+/* ---------- page scroll: nav state, menu line, logo ring ---------- */
+const nav = $('#nav'), menu = $('#menu'), menuLine = $('.menu-line'), cupring = $('#cupring');
+let pageQueued = false, navSolid = null, mpLast = -1, ringShow = null;
+let mpTarget = 0, mpShown = 0, mpRaf = null, mpTime = 0;
+function queuePage() { if (!pageQueued) { pageQueued = true; requestAnimationFrame(updatePage); } }
+/* the menu line and the logo ring ease toward the reading position instead of jumping with each scroll step */
+function writeMp(mp) {
+  if (Math.abs(mp - mpLast) > 0.0008 || (mp !== mpLast && (mp === 0 || mp === 1))) {
+    mpLast = mp;
+    cupring.style.setProperty('--mp', (100 - mp * 100).toFixed(2));
+    menuLine.style.setProperty('--mp', mp.toFixed(4));
+  }
+}
+function mpTick(now) {
+  const dt = Math.min(100, now - (mpTime || now));
+  mpTime = now;
+  mpShown += (mpTarget - mpShown) * (1 - Math.pow(1 - 0.12, dt / 16.667));
+  if (Math.abs(mpTarget - mpShown) < 0.0004) { mpShown = mpTarget; mpRaf = null; mpTime = 0; }
+  else mpRaf = requestAnimationFrame(mpTick);
+  writeMp(mpShown);
+}
+function updatePage() {
+  pageQueued = false;
+  const vh = innerHeight;
+  const solid = hero.getBoundingClientRect().bottom <= nav.offsetHeight + 1;
+  if (solid !== navSolid) { navSolid = solid; nav.classList.toggle('solid', solid); d.body.classList.toggle('in-hero', !solid); }
+  const mr = menu.getBoundingClientRect();
+  mpTarget = clamp((vh * 0.5 - mr.top) / mr.height, 0, 1);
+  if (RM.matches) { mpShown = mpTarget; writeMp(mpShown); }
+  else if (mpRaf === null) mpRaf = requestAnimationFrame(mpTick);
+  const show = mr.top < vh * 0.55 && mr.bottom > vh * 0.45;
+  if (show !== ringShow) { ringShow = show; cupring.classList.toggle('show', show); if (!show) closeRing(); }
+}
+addEventListener('scroll', queuePage, { passive: true });
+addEventListener('resize', queuePage, { passive: true });
+
+/* ---------- chips and ring list follow the section being read ---------- */
+const chipsIn = $('.chips-in');
+const chipLinks = $$('.chips a');
+const crList = $('#cr-list');
+crList.innerHTML = chipLinks.map(a => '<li><a href="' + a.getAttribute('href') + '">' + a.textContent + '</a></li>').join('');
+const ringLinks = $$('a', crList);
+let activeId = null;
+function setActive(id) {
+  if (id === activeId) return;
+  activeId = id;
+  const href = '#' + id;
+  chipLinks.forEach(a => {
+    const on = a.getAttribute('href') === href;
+    if (on) { a.setAttribute('aria-current', 'true'); chipsIn.scrollTo({ left: a.offsetLeft - 16, behavior: RM.matches ? 'auto' : 'smooth' }); }
+    else a.removeAttribute('aria-current');
+  });
+  ringLinks.forEach(a => a.getAttribute('href') === href ? a.setAttribute('aria-current', 'true') : a.removeAttribute('aria-current'));
+}
+const sio = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) setActive(e.target.id); }), { rootMargin: '-40% 0px -55% 0px' });
+$$('.msec').forEach(s => sio.observe(s));
+
+const crBtn = $('.cr-btn'), crPanel = $('#cr-panel');
+let ringOpen = false;
+function openRing() { ringOpen = true; crPanel.hidden = false; crBtn.setAttribute('aria-expanded', 'true'); }
+function closeRing() { if (!ringOpen) return; ringOpen = false; crPanel.hidden = true; crBtn.setAttribute('aria-expanded', 'false'); }
+crBtn.addEventListener('click', () => ringOpen ? closeRing() : openRing());
+crPanel.addEventListener('click', e => { if (e.target.closest('a')) closeRing(); });
+d.addEventListener('click', e => { if (ringOpen && !cupring.contains(e.target)) closeRing(); });
+d.addEventListener('keydown', e => { if (e.key === 'Escape' && ringOpen) { closeRing(); crBtn.focus(); } });
+
+/* ---------- the preorder: + on a dish, the list gathers below, WhatsApp opens with it ---------- */
+const KEY = 'blackoil-preorder-v1';
+const dishEls = new Map($$('.dish').map(el => [el.dataset.id, el]));
+const obBtn = $('#ob-btn'), obCount = $('#ob-count'), obSum = $('#ob-sum');
+const sheet = $('#sheet'), sheetList = $('#sheet-list'), sheetSum = $('#sheet-sum'), sheetWa = $('#sheet-wa');
+const live = $('#live');
+let order = {};
+try {
+  const saved = JSON.parse(localStorage.getItem(KEY) || '{}');
+  for (const [id, q] of Object.entries(saved)) if (dishEls.has(id) && q > 0) order[id] = Math.min(99, q | 0);
+} catch (e) { order = {}; }
+const fmt = n => n.toLocaleString('ru-RU') + ' ₸';
+const save = () => { try { localStorage.setItem(KEY, JSON.stringify(order)); } catch (e) {} };
+function totals() {
+  let c = 0, s = 0;
+  for (const [id, q] of Object.entries(order)) { c += q; s += q * (+dishEls.get(id).dataset.price || 0); }
+  return { c, s };
+}
+function message() {
+  const lines = Object.keys(order).map((id, i) => (i + 1) + '. ' + dishEls.get(id).dataset.name + ' × ' + order[id]);
+  return 'Здравствуйте! Хочу сделать предзаказ:\n' + lines.join('\n') + '\nСумма по меню: ' + fmt(totals().s);
+}
+function renderOrder() {
+  const { c, s } = totals();
+  d.body.classList.toggle('has-order', c > 0);
+  obCount.textContent = c;
+  obSum.textContent = fmt(s);
+  dishEls.forEach((el, id) => {
+    const b = $('.add', el);
+    if (!b) return;
+    if (order[id]) b.dataset.qty = order[id]; else delete b.dataset.qty;
+  });
+  if (sheet.open) renderSheet();
+}
+function renderSheet() {
+  sheetList.textContent = '';
+  const ids = Object.keys(order);
+  if (!ids.length) {
+    const li = d.createElement('li'); li.className = 'sheet-empty'; li.textContent = 'Пока пусто. Добавьте блюда из меню.';
+    sheetList.appendChild(li);
+  }
+  for (const id of ids) {
+    const el = dishEls.get(id), q = order[id], name = el.dataset.name;
+    const li = d.createElement('li'); li.className = 'si';
+    const nm = d.createElement('span'); nm.className = 'si-name'; nm.textContent = name;
+    const pr = d.createElement('span'); pr.className = 'si-price mono'; pr.textContent = fmt(q * (+el.dataset.price || 0));
+    const ctl = d.createElement('span'); ctl.className = 'si-ctl';
+    const dec = d.createElement('button'); dec.type = 'button'; dec.dataset.act = 'dec'; dec.dataset.id = id; dec.textContent = '−'; dec.setAttribute('aria-label', 'Убрать одну порцию: ' + name);
+    const qt = d.createElement('span'); qt.textContent = q;
+    const inc = d.createElement('button'); inc.type = 'button'; inc.dataset.act = 'inc'; inc.dataset.id = id; inc.textContent = '+'; inc.setAttribute('aria-label', 'Добавить порцию: ' + name);
+    ctl.append(dec, qt, inc);
+    li.append(nm, ctl, pr);
+    sheetList.appendChild(li);
+  }
+  sheetSum.textContent = fmt(totals().s);
+  sheetWa.href = WA + encodeURIComponent(ids.length ? message() : GREET);
+  sheetWa.toggleAttribute('aria-disabled', !ids.length);
+}
+function openSheet() {
+  if (sheetClosing) { sheetClosing = false; clearTimeout(sheetTimer); sheet.classList.remove('closing'); }
+  renderSheet();
+  if (sheet.open) return;
+  if (typeof sheet.showModal === 'function') sheet.showModal(); else sheet.setAttribute('open', '');
+  d.body.classList.add('sheet-open');
+}
+let sheetClosing = false, sheetTimer = 0;
+function finishClose() {
+  if (!sheetClosing) return;
+  sheetClosing = false;
+  clearTimeout(sheetTimer);
+  sheet.classList.remove('closing');
+  if (sheet.open) sheet.close ? sheet.close() : sheet.removeAttribute('open');
+}
+/* slide the sheet away first, then really close it */
+function closeSheet() {
+  if (!sheet.open || sheetClosing) return;
+  if (RM.matches || !sheet.close) { sheet.close ? sheet.close() : sheet.removeAttribute('open'); return; }
+  sheetClosing = true;
+  sheet.classList.add('closing');
+  sheetTimer = setTimeout(finishClose, 420);
+}
+sheet.addEventListener('animationend', e => { if (e.target === sheet && /^sheetout/.test(e.animationName)) finishClose(); });
+sheet.addEventListener('close', () => { d.body.classList.remove('sheet-open'); sheetClosing = false; sheet.classList.remove('closing'); });
+sheet.addEventListener('cancel', e => { e.preventDefault(); closeSheet(); });
+/* a swipe or wheel on the shaded page behind the sheet closes it too, like a tap there does */
+let touchOutside = false;
+sheet.addEventListener('touchstart', e => { touchOutside = e.target === sheet; }, { passive: true });
+sheet.addEventListener('touchmove', () => { if (touchOutside) { touchOutside = false; closeSheet(); } }, { passive: true });
+sheet.addEventListener('wheel', e => { if (e.target === sheet) closeSheet(); }, { passive: true });
+sheet.addEventListener('click', e => {
+  if (e.target === sheet || e.target.closest('[data-close]')) { closeSheet(); return; }
+  const b = e.target.closest('[data-act]');
+  if (!b) return;
+  const id = b.dataset.id;
+  order[id] = (order[id] || 0) + (b.dataset.act === 'inc' ? 1 : -1);
+  if (order[id] <= 0) delete order[id];
+  if (order[id] > 99) order[id] = 99;
+  save(); renderOrder();
+});
+$('#sheet-clear').addEventListener('click', () => { order = {}; save(); renderOrder(); closeSheet(); live.textContent = 'Предзаказ очищен.'; });
+obBtn.addEventListener('click', openSheet);
+
+function flyDrop(from) {
+  if (RM.matches) return;
+  const a = from.getBoundingClientRect();
+  const x0 = a.left + a.width / 2, y0 = a.top + a.height / 2;
+  const x1 = innerWidth / 2, y1 = innerHeight - 40;
+  const dot = d.createElement('span'); dot.className = 'drop';
+  dot.style.left = (x0 - 6) + 'px'; dot.style.top = (y0 - 6) + 'px';
+  d.body.appendChild(dot);
+  const dx = x1 - x0, dy = y1 - y0;
+  const anim = dot.animate([
+    { transform: 'translate(0,0) scale(1)', opacity: 1 },
+    { transform: 'translate(' + dx * 0.45 + 'px,' + (dy * 0.45 - 70) + 'px) scale(.95)', opacity: 1, offset: 0.5 },
+    { transform: 'translate(' + dx + 'px,' + dy + 'px) scale(.4)', opacity: 0 }
+  ], { duration: 680, easing: 'cubic-bezier(.45,0,.55,1)' });
+  anim.onfinish = () => dot.remove();
+  obBtn.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.035)' }, { transform: 'scale(1)' }], { duration: 380, delay: 560, easing: 'ease-out' });
+}
+$('#menu-list').addEventListener('click', e => {
+  const b = e.target.closest('.add');
+  if (!b) return;
+  const el = b.closest('.dish'), id = el.dataset.id;
+  order[id] = Math.min(99, (order[id] || 0) + 1);
+  save(); renderOrder(); flyDrop(b);
+  live.textContent = 'Добавлено: ' + $('.dish-name', el).textContent + '. В предзаказе: ' + totals().c + '.';
+});
+$$('[data-wa]').forEach(a => a.addEventListener('click', e => {
+  if (totals().c > 0) { e.preventDefault(); openSheet(); }
+}));
+
+/* ---------- start ---------- */
+renderOrder();
+applyHeroMode();
+if (RM.matches) pinToFinalStates();
+updatePage();
+})();
+</script>
+</body>
+</html>
