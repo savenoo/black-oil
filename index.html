@@ -15,7 +15,7 @@
 <meta property="og:url" content="https://savenoo.github.io/black-oil/">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="preload" as="image" href="assets/hero-ending.jpg">
+<link rel="preload" as="image" href="assets/hero/000.webp" type="image/webp" fetchpriority="high">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500&family=Great+Vibes&family=PT+Mono&family=PT+Serif:ital,wght@0,700;1,400&display=swap">
 <style>
 :root{
@@ -31,7 +31,8 @@
 }
 *,*::before,*::after{box-sizing:border-box}
 html{overflow-x:hidden;overflow-x:clip;scroll-behavior:smooth;-webkit-text-size-adjust:100%;background:var(--canvas)}
-body{margin:0;overflow-x:hidden;overflow-x:clip;font:400 16px/1.5 var(--sans);color:var(--text);background:var(--canvas);-webkit-font-smoothing:antialiased}
+body{margin:0;overflow-x:hidden;overflow-x:clip;font:400 16px/1.5 var(--sans);color:var(--text);background:var(--canvas);-webkit-font-smoothing:antialiased;animation:pagein .7s var(--ease-out) backwards}
+@keyframes pagein{from{opacity:0}}
 h1,h2,h3,h4,p,figure,blockquote,ul{margin:0}
 ul{padding:0;list-style:none}
 img{max-width:100%;display:block}
@@ -82,24 +83,110 @@ button{font:inherit;color:inherit;cursor:pointer}
 @media (max-width:369px){.nav-cta{display:none}}
 @media (min-width:760px){.nav-links{justify-content:center;gap:44px}}
 
-/* hero: one still frame, nothing moves */
-.hero{position:relative;min-height:100vh;min-height:100svh;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden;background:var(--espresso);color:var(--ink);text-shadow:var(--tshadow)}
-.hero-bg{position:absolute;inset:0;z-index:0;background:var(--espresso) url("assets/hero-ending.jpg") 88% 100%/cover no-repeat}
-.hero::before{content:"";position:absolute;inset:0;z-index:1;pointer-events:none;background:linear-gradient(to top,rgba(var(--scrim),.78) 0%,rgba(var(--scrim),.5) 26%,rgba(var(--scrim),0) 56%)}
-.hero-in{position:relative;z-index:2;padding:calc(var(--navh) + 5svh) 12px calc(8svh + env(safe-area-inset-bottom))}
-/* the script line sits above the wordmark; the wordmark runs the full width of the screen */
-.hero .bin{display:flex;flex-direction:column-reverse;container-type:inline-size}
-.h-hero{font:700 16.2vw/.84 var(--serif);letter-spacing:.01em;white-space:nowrap;margin:0}
-@supports (width:1cqw){.h-hero{font-size:calc(100cqw/5.34)}}
-.hero .line{font:400 clamp(34px,9.6vw,58px)/1.12 var(--script);margin:0 0 4px 4px}
+/* hero */
+.hero{position:relative;height:500vh;height:500svh;background:var(--espresso)}
+.stage{position:sticky;top:0;height:100vh;height:100lvh;overflow:hidden;background:var(--espresso);color:var(--ink)}
+.vwrap{position:absolute;inset:0}
+/* phone: the film box keeps its 9:16 shape and slides sideways with --vx (set from scroll),
+   so the portafilter starts dead centre and the camera drifts right to show the cup handle */
+.poster{position:absolute;top:0;left:50%;height:100%;width:max(100%,calc(100vh*9/16));width:max(100%,calc(100lvh*9/16));transform:translate3d(calc(-50% - max(0px,100% - 100vw)*var(--vx,-.08)),0,0);will-change:transform}
+/* the canvas keeps the frames' own 9:16 shape (its height follows its width) and sits on the same 55% line as the poster */
+.vwrap canvas{position:absolute;top:55%;left:50%;height:auto;width:max(100%,calc(100vh*9/16));width:max(100%,calc(100lvh*9/16));transform:translate3d(calc(-50% - max(0px,100% - 100vw)*var(--vx,-.08)),-55%,0);will-change:transform}
+.poster{background:var(--espresso) 50% 55%/cover no-repeat}
+.poster-end{opacity:0;transition:opacity .9s var(--ease-out)}
+.vwrap canvas{opacity:0;transition:opacity .5s var(--ease-out)}
+.stage.has-frame canvas{opacity:1}
+.stage.video-failed canvas{display:none}
+.stage.video-failed.late .poster-end{opacity:1}
+.scrim{position:absolute;inset:0;pointer-events:none;background:radial-gradient(ellipse 120% 90% at 50% 45%,rgba(var(--scrim),0) 40%,rgba(var(--scrim),.55) 100%)}
+.loader{position:absolute;left:50%;bottom:calc(3svh + env(safe-area-inset-bottom));width:34px;height:34px;margin-left:-17px;color:rgba(246,236,223,.75);transition:opacity .6s var(--ease-out)}
+.loader svg{width:100%;height:100%;transform:rotate(-90deg)}
+.loader .track{stroke:rgba(246,236,223,.18)}
+.stage.video-ready .loader,.stage.video-failed .loader{opacity:0}
+.cue{position:absolute;left:50%;bottom:calc(3svh + env(safe-area-inset-bottom));width:28px;height:28px;margin-left:-14px;color:rgba(246,236,223,.8);opacity:0;transition:opacity .8s var(--ease-out) .3s;pointer-events:none}
+.stage.video-ready .cue,.stage.video-failed .cue{opacity:1}
+.cue svg{width:100%;height:100%;animation:cue 2.6s var(--ease-io) -1s infinite}
+@keyframes cue{50%{transform:translateY(6px)}}
+.stage.past-cue .cue{opacity:0;transition-delay:0s}
 
-/* desktop and landscape: the vertical photo stands as a centred column with soft edges */
+.band{position:absolute;inset:0;display:flex;flex-direction:column;padding:calc(var(--navh) + 5svh) 22px calc(100lvh - 100svh + 11svh);opacity:0;pointer-events:none;text-shadow:var(--tshadow)}
+.band::before{content:"";position:absolute;inset:0;pointer-events:none;opacity:calc(.25 + .75*var(--k,1))}
+.band.on .btn{pointer-events:auto}
+.band .btn{text-shadow:none}
+.bin{position:relative}
+.b1{justify-content:flex-end;padding-left:12px;padding-right:12px;padding-bottom:calc(100lvh - 100svh + 8svh)}
+.b1 .bin{display:flex;flex-direction:column-reverse;container-type:inline-size}
+.b1::before{background:linear-gradient(to top,rgba(var(--scrim),.74) 0%,rgba(var(--scrim),.5) 26%,rgba(var(--scrim),0) 58%)}
+.b2{justify-content:flex-start;padding-top:calc(var(--navh) + 8svh)}
+.b2::before{background:linear-gradient(to bottom,rgba(var(--scrim),.8) 0%,rgba(var(--scrim),.7) 38%,rgba(var(--scrim),0) 68%)}
+.b3{justify-content:flex-start;align-items:center;text-align:center}
+.b3::before{background:radial-gradient(ellipse 100% 52% at 50% 20%,rgba(var(--scrim),.66) 0%,rgba(var(--scrim),.42) 50%,rgba(var(--scrim),0) 82%)}
+.b3 .ctas{justify-content:center}
+
+.h-hero{font:700 clamp(52px,15vw,96px)/.95 var(--serif);letter-spacing:.015em;margin:12px 0 14px}
+/* the wordmark runs the full width of the screen along the bottom */
+.b1 .h-hero{font-size:16.2vw;font-size:calc(100cqw/5.34);line-height:.84;letter-spacing:.01em;white-space:nowrap;margin:0}
+.b1 .line{font:400 clamp(34px,9.6vw,58px)/1.12 var(--script);max-width:none;margin:0 0 4px 4px}
+.h-band{font:400 clamp(52px,14.4vw,92px)/1.06 var(--script);max-width:9em}
+.b3 .h-band{margin-inline:auto}
+.line{font-size:18px;line-height:1.45;max-width:30ch;margin-top:14px}
+.b3 .line{margin:12px auto 22px}
+
+/* entrances, all scrubbed off --k */
+.split .w{display:inline-block;white-space:nowrap}
+.b1 .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*2.8,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*-24px))}
+/* band 2 is written in, word by word, left to right like a pen */
+.b2 .h-band .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*2.6,1);-webkit-clip-path:inset(-1em calc((1 - var(--kc))*(100% + 2em) - 1em) -1em -1em);clip-path:inset(-1em calc((1 - var(--kc))*(100% + 2em) - 1em) -1em -1em)}
+.b2 .line .w{--kc:clamp(0,(var(--k,0) - .35 - var(--th,0)*.5)*3,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*14px))}
+.b3 .h-band .w{--kc:clamp(0,(var(--k,0) - var(--th,0))*3,1);opacity:var(--kc);transform:translateY(calc((1 - var(--kc))*22px))}
+.b3 .sub{display:grid;--ks:clamp(0,(var(--k,0) - .62)*4,1)}
+.b3 .sub>span{grid-area:1/1}
+.b3 .sub .sharp{opacity:var(--ks)}
+.b3 .sub .soft{filter:blur(10px);opacity:calc(min(1,var(--ks)*3)*(1 - var(--ks)))}
+.b3 .ctas{--kb:clamp(0,(var(--k,0) - .78)*5,1);opacity:var(--kb);transform:translateY(calc((1 - var(--kb))*14px))}
+
+/* desktop and landscape: the vertical film stands as a column, captions beside it */
 @media (orientation:landscape){
-  .hero-bg{left:50%;right:auto;width:min(100%,calc(100lvh*9/16));transform:translateX(-50%);background-position:50% 100%;-webkit-mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent);mask-image:linear-gradient(to right,transparent,#000 18%,#000 82%,transparent)}
-  .hero-in{padding:var(--navh) max(3vw,20px) 8vh}
-  .h-hero{text-align:center}
-  @supports (width:1cqw){.h-hero{font-size:min(calc(100cqw/5.34),17vh)}}
-  .hero .line{text-align:center;margin:0 0 4px;font-size:clamp(40px,3.6vw,64px)}
+  .stage{--colw:min(100%,calc(100lvh*9/16));--side:calc((100% - var(--colw))/2)}
+  .vwrap{left:var(--side);right:var(--side)}
+  .vwrap::before,.vwrap::after{content:"";position:absolute;top:0;bottom:0;width:18%;z-index:2;pointer-events:none}
+  .vwrap::before{left:-1px;background:linear-gradient(to right,var(--espresso),rgba(45,24,11,0))}
+  .vwrap::after{right:-1px;background:linear-gradient(to left,var(--espresso),rgba(45,24,11,0))}
+  .band{padding-top:var(--navh);padding-bottom:0;justify-content:center}
+  .b1{justify-content:flex-end;padding:var(--navh) max(3vw,20px) 8vh}
+  .b3{align-items:flex-start;text-align:left;padding-left:max(5vw,28px);padding-right:calc(100% - var(--side) + 2.5vw)}
+  .b2{align-items:flex-end;text-align:right;padding-right:max(5vw,28px);padding-left:calc(100% - var(--side) + 2.5vw)}
+  .b2 .line{margin-left:auto}
+  .b3 .ctas{justify-content:flex-start}
+  .b3 .line{margin:14px 0 24px}
+  .b3::before{background:linear-gradient(to right,rgba(var(--scrim),.5),rgba(var(--scrim),0) 45%)}
+  .b2::before{background:linear-gradient(to left,rgba(var(--scrim),.5),rgba(var(--scrim),0) 45%)}
+  .h-hero{font-size:clamp(40px,4.2vw,76px)}
+  .b1 .line{font-size:clamp(40px,3.6vw,64px)}
+  .h-band{font-size:clamp(50px,5vw,84px);max-width:8em}
+  .b3 .h-band{margin-inline:0}
+  .line{font-size:clamp(17px,1.35vw,21px)}
+  .poster{left:0;width:100%;transform:translateZ(0)}
+  .vwrap canvas{left:0;width:100%;top:50%;transform:translate3d(0,-50%,0)}
+}
+
+/* static hero: reduced motion and phones held sideways */
+.static-hero{display:none;position:relative;min-height:100vh;min-height:100svh;background:var(--espresso);color:var(--ink);text-shadow:var(--tshadow)}
+.sh-bg{position:absolute;inset:0;background:var(--espresso) url("assets/hero-ending.jpg") 80% 100%/cover no-repeat}
+.sh-bg::after{content:"";position:absolute;inset:0;background:linear-gradient(to bottom,rgba(var(--scrim),.72) 0%,rgba(var(--scrim),.42) 42%,rgba(var(--scrim),0) 66%)}
+.sh-in{position:relative;align-self:start;padding:calc(var(--navh) + 7svh) 22px 40px;text-align:center;display:flex;flex-direction:column;align-items:center}
+.sh-in .line{margin:4px auto 24px}
+.sh-in .btn{text-shadow:none}
+@media (orientation:landscape){
+  .sh-bg{background-size:auto 100%;background-position:88% 100%}
+  .sh-bg::after{background:linear-gradient(to right,rgba(var(--scrim),.85) 0%,rgba(var(--scrim),.5) 40%,rgba(var(--scrim),0) 60%)}
+  .sh-in{align-self:center;text-align:left;align-items:flex-start;padding:var(--navh) 0 0 max(6vw,28px);max-width:min(560px,60vw)}
+  .sh-in .line{margin:4px 0 24px}
+}
+@media (prefers-reduced-motion: reduce), (orientation: landscape) and (pointer: coarse) and (max-height: 560px){
+  .hero{height:auto}
+  .stage{display:none}
+  .static-hero{display:grid}
 }
 
 /* sections */
@@ -356,6 +443,7 @@ body.sheet-open{overflow:hidden}
   .btn,.btn-sm{min-height:46px}
   .chips a{min-height:44px}
 }
+@media (max-height:560px) and (orientation:landscape){.cue,.loader{display:none}}
 
 /* reduced motion: everything in its final state, nothing moves */
 @media (prefers-reduced-motion: reduce){
@@ -367,7 +455,7 @@ body.sheet-open{overflow:hidden}
 }
 .pinned .menu-line i,.pinned .pour i{transform:none!important}
 </style>
-<noscript><style>.cupring,.orderbar,.add{display:none!important}</style></noscript>
+<noscript><style>.stage{display:none!important}.hero{height:auto!important}.static-hero{display:grid!important}.cupring,.orderbar,.add{display:none!important}</style></noscript>
 </head>
 <body>
 <!-- the traced BLACK OIL cup mark, without its round badge; used by the nav, the menu ring and the footer -->
@@ -391,11 +479,52 @@ body.sheet-open{overflow:hidden}
 </header>
 
 <section class="hero" id="top" aria-label="BLACK OIL, кофейня в Семее">
-  <div class="hero-bg" aria-hidden="true"></div>
-  <div class="hero-in">
-    <div class="bin">
+  <div class="stage" id="stage">
+    <div class="vwrap" aria-hidden="true">
+      <div class="poster"></div>
+      <div class="poster poster-end"></div>
+      <canvas id="hero-canvas" width="720" height="1280"></canvas>
+    </div>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <div class="band b1" data-a="0" data-b="0.28">
+      <div class="bin">
+        <h1 class="h-hero" data-split="w">BLACK OIL</h1>
+        <p class="line" data-split="w">Утро начинается правильно.</p>
+      </div>
+    </div>
+
+    <div class="band b2" data-a="0.33" data-b="0.645" data-ramp="0.08">
+      <div class="bin">
+        <h2 class="h-band" data-split="w">День проходит со&nbsp;вкусом.</h2>
+        <p class="line" data-split="w">Кофе собственной обжарки. Завтраки, обеды, авторская кухня.</p>
+      </div>
+    </div>
+
+    <div class="band b3" data-a="0.70" data-b="1" data-ramp="0.13">
+      <div class="bin">
+        <h2 class="h-band" data-split="w" data-spread="0.3">Вечер остаётся в&nbsp;памяти.</h2>
+        <p class="line sub"><span class="soft" aria-hidden="true">Десерты собственного приготовления.</span><span class="sharp">Десерты собственного приготовления.</span></p>
+        <div class="ctas">
+          <a class="btn btn-accent" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ в WhatsApp</a>
+          <a class="btn btn-ghost" href="#menu">Открыть меню</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="loader" aria-hidden="true"><svg viewBox="0 0 48 48"><circle class="track" cx="24" cy="24" r="20" fill="none" stroke-width="3"/><circle cx="24" cy="24" r="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-dasharray="126" style="stroke-dashoffset:var(--ld,126)"/></svg></div>
+    <div class="cue" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></div>
+  </div>
+
+  <div class="static-hero">
+    <div class="sh-bg" aria-hidden="true"></div>
+    <div class="sh-in">
       <h1 class="h-hero">BLACK OIL</h1>
-      <p class="line">Утро начинается правильно.</p>
+      <p class="line">Кофе собственной обжарки. Завтраки, обеды, авторская кухня, десерты собственного приготовления.</p>
+      <div class="ctas">
+        <a class="btn btn-accent" data-wa href="https://wa.me/77004161773" target="_blank" rel="noopener">Предзаказ в WhatsApp</a>
+        <a class="btn btn-ghost" href="#menu">Открыть меню</a>
+      </div>
     </div>
   </div>
 </section>
@@ -1138,6 +1267,8 @@ root.classList.add('js');
 const $ = (s, c = d) => c.querySelector(s);
 const $$ = (s, c = d) => [...c.querySelectorAll(s)];
 const clamp = (v, lo, hi) => Math.min(hi, Math.max(lo, v));
+const smooth = (p, e0, e1) => { const t = clamp((p - e0) / (e1 - e0), 0, 1); return t * t * (3 - 2 * t); };
+const rng = seed => { let s = seed >>> 0; return () => (s = (s * 1664525 + 1013904223) >>> 0) / 4294967296; };
 const onMQ = (m, fn) => m.addEventListener ? m.addEventListener('change', fn) : m.addListener(fn);
 const RM = matchMedia('(prefers-reduced-motion: reduce)');
 
@@ -1145,10 +1276,245 @@ const PHONE = '77004161773';
 const WA = 'https://wa.me/' + PHONE + '?text=';
 const GREET = 'Здравствуйте! Хочу сделать предзаказ.';
 
+/* ---------- split headline text once, seeded so it is identical on every load ---------- */
+function split(el, mode, seed, spread) {
+  const text = el.textContent.trim().replace(/[ \t\r\n]+/g, ' ');   /* a no-break space keeps two words together */
+  const r = rng(seed);
+  el.textContent = '';
+  const sr = d.createElement('span'); sr.className = 'sr-only'; sr.textContent = text;
+  const vis = d.createElement('span'); vis.className = 'split'; vis.setAttribute('aria-hidden', 'true');
+  const words = text.split(' ');
+  const total = text.replace(/ /g, '').length;
+  let ci = 0;
+  words.forEach((w, wi) => {
+    const ws = d.createElement('span'); ws.className = 'w';
+    ws.style.setProperty('--th', (wi / Math.max(1, words.length) * spread + r() * 0.05).toFixed(3));
+    if (mode === 'c') {
+      for (const ch of w) {
+        const cs = d.createElement('span'); cs.className = 'c'; cs.textContent = ch;
+        cs.style.setProperty('--th', (ci / total * 0.55 + r() * 0.06).toFixed(3));
+        ci++; ws.appendChild(cs);
+      }
+    } else ws.textContent = w;
+    vis.appendChild(ws);
+    if (wi < words.length - 1) vis.appendChild(d.createTextNode(' '));
+  });
+  el.append(sr, vis);
+}
+$$('[data-split]').forEach((el, i) => split(el, el.dataset.split, 101 + i * 17, +el.dataset.spread || 0.45));
+
 /* ---------- WhatsApp links carry a greeting ---------- */
 $$('[data-wa]').forEach(a => { a.href = WA + encodeURIComponent(GREET); });
 
-const hero = $('#top');
+/* ---------- hero scrub: still frames drawn on a canvas by scroll position ----------
+   No <video> on purpose. A phone can start a video by itself, and a video's seeks can hang, which
+   froze the film on one frame. A canvas shows only the frame we draw, the moment we draw it: it cannot
+   play on its own and there is no seek to wait for. Frames load coarse to fine; until a frame has
+   arrived, its nearest loaded neighbour stands in, so scrolling always moves the picture. */
+const hero = $('#top'), stage = $('#stage'), cv = $('#hero-canvas');
+const loader = $('.loader'), posters = $$('.poster');
+const FRAMES = 145;   /* written by build/process-video.js */
+const frameSrc = i => 'assets/hero/' + String(i).padStart(3, '0') + '.webp';
+const ENDING = 'assets/hero-ending.jpg';
+const ctx = cv.getContext ? cv.getContext('2d', { alpha: false }) : null;
+const frames = new Array(FRAMES).fill(null);
+let target = 0, shown = 0, rafId = null, lastTick = 0, tickAt = 0, scrubOn = false, inited = false;
+let loadK = 0, late = null, pastCue = null, vxLast = null;
+let drawn = -1, hasFrame = false, loaded = 0, settled = 0, readyAt = FRAMES;
+
+/* the frame for this scroll position, or the nearest one that has arrived */
+function nearestFrame(i) {
+  for (let k = 0; k < FRAMES; k++) {
+    if (i - k >= 0 && frames[i - k]) return i - k;
+    if (i + k < FRAMES && frames[i + k]) return i + k;
+  }
+  return -1;
+}
+function drawFrame(force) {
+  if (!ctx) return;
+  const j = nearestFrame(Math.round(clamp(shown, 0, 1) * (FRAMES - 1)));
+  if (j < 0 || (j === drawn && !force)) return;
+  try { ctx.drawImage(frames[j], 0, 0, cv.width, cv.height); }
+  catch (e) { frames[j] = null; return; }   /* a frame the browser cannot paint: its neighbour takes over */
+  drawn = j;
+  cv.frame = j;   /* read by tests */
+  if (!hasFrame) { hasFrame = true; stage.classList.add('has-frame'); }
+}
+/* back to the tab, back to the page, the browser dropped the canvas: draw what the scroll says now */
+function redraw() {
+  if (!scrubOn) return;
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; lastTick = 0; }
+  target = shown = heroProgress();
+  drawFrame(true);
+  updateCaptions(shown);
+}
+
+/* load order: the frame for where the page is, both ends, then every 32nd, 16th ... down to every one */
+function frameOrder(first) {
+  const seen = new Uint8Array(FRAMES), order = [];
+  const add = i => { if (!seen[i]) { seen[i] = 1; order.push(i); } };
+  add(first); add(0); add(FRAMES - 1);
+  for (let s = 32; s >= 1; s >>= 1) {
+    for (let i = 0; i < FRAMES; i += s) add(i);
+    if (s === 4) readyAt = order.length;   /* every fourth frame in: the film already reads as motion */
+  }
+  return order;
+}
+function loadFrame(i, tries, prio) {
+  return new Promise(done => {
+    const img = new Image();
+    img.decoding = 'async';
+    img.fetchPriority = prio;
+    img.onload = () => {
+      const keep = () => { frames[i] = img; loaded++; settle(); done(); };
+      if (img.decode) img.decode().then(keep, keep); else keep();
+    };
+    img.onerror = () => {
+      if (tries < 2) setTimeout(() => loadFrame(i, tries + 1, prio).then(done), 700 * (tries + 1));
+      else { settle(); done(); }
+    };
+    img.src = frameSrc(i);
+  });
+}
+function settle() {
+  settled++;
+  loader.style.setProperty('--ld', Math.round(126 * (1 - Math.min(1, settled / readyAt))));
+  if (settled >= readyAt && loaded && !stage.classList.contains('video-ready')) stage.classList.add('video-ready');
+  if (settled >= FRAMES && !loaded) failVideo();
+  drawFrame(false);   /* a frame nearer to the scroll position than the one on screen may have come */
+}
+function loadFrames() {
+  const order = frameOrder(Math.round(heroProgress() * (FRAMES - 1)));
+  let next = 1, busy = 0;
+  const pump = () => {
+    while (busy < 6 && next < order.length) {
+      busy++;
+      loadFrame(order[next++], 0, 'low').then(() => { busy--; pump(); });
+    }
+  };
+  /* the frame on screen first; the rest, six at a time, once the page itself has loaded,
+     so the browser's loading bar does not wait for the film (or after 3 s at the latest) */
+  loadFrame(order[0], 0, 'high').then(() => {
+    if (d.readyState === 'complete') pump();
+    else { addEventListener('load', pump, { once: true }); setTimeout(pump, 3000); }
+  });
+}
+/* a 1x1 WebP: very old browsers that cannot show the frames get the still poster instead */
+function webpOK() {
+  return new Promise(res => {
+    const t = new Image();
+    t.onload = () => res(t.width === 1);
+    t.onerror = () => res(false);
+    t.src = 'data:image/webp;base64,UklGRiIAAABXRUJQVlA4IBYAAAAwAQCdASoBAAEADsD+JaQAA3AAAAAA';
+  });
+}
+
+function heroProgress() {
+  const range = hero.offsetHeight - stage.offsetHeight;
+  if (range <= 0) return 0;
+  return clamp(-hero.getBoundingClientRect().top / range, 0, 1);
+}
+
+const bands = $$('.band').map((el, i, a) => ({
+  el, a: +el.dataset.a, b: +el.dataset.b, ramp: +el.dataset.ramp || 0,
+  first: i === 0, last: i === a.length - 1, op: -1, k: -1, on: null
+}));
+function updateCaptions(p) {
+  for (const B of bands) {
+    const f = Math.min(0.04, (B.b - B.a) / 3);
+    const op = (B.first ? 1 : smooth(p, B.a, B.a + f)) * (B.last ? 1 : 1 - smooth(p, B.b - f, B.b));
+    let k = clamp((p - B.a) / (B.ramp || Math.min(0.06, (B.b - B.a) * 0.35)), 0, 1);
+    if (B.first) k = Math.max(k, loadK);
+    if (Math.abs(op - B.op) > 0.004 || (op !== B.op && (op === 0 || op === 1))) { B.op = op; B.el.style.opacity = op.toFixed(3); }
+    if (Math.abs(k - B.k) > 0.008 || (k !== B.k && (k === 0 || k === 1))) { B.k = k; B.el.style.setProperty('--k', k.toFixed(3)); }
+    const on = op > 0.5;
+    if (on !== B.on) { B.on = on; B.el.classList.toggle('on', on); }
+  }
+  /* film framing: portafilter and stream centred, then a slow drift right as the cup settles */
+  const vx = -0.08 + 0.28 * smooth(p, 0.55, 0.92);
+  if (Math.abs(vx - vxLast) > 0.0006 || (vx !== vxLast && (p === 0 || p === 1))) { vxLast = vx; stage.style.setProperty('--vx', vx.toFixed(4)); }
+  const l = p > 0.5;
+  if (l !== late) { late = l; stage.classList.toggle('late', l); }
+  const pc = p > 0.04;
+  if (pc !== pastCue) { pastCue = pc; stage.classList.toggle('past-cue', pc); }
+}
+
+function tick(now) {
+  tickAt = performance.now();
+  const dt = Math.min(100, now - (lastTick || now));
+  lastTick = now;
+  shown += (target - shown) * (1 - Math.pow(1 - 0.16, dt / 16.667));
+  if (Math.abs(target - shown) < 0.0005) { shown = target; rafId = null; lastTick = 0; }
+  else rafId = requestAnimationFrame(tick);
+  drawFrame(false);
+  updateCaptions(shown);
+}
+function onScroll() {
+  if (!scrubOn) return;
+  target = heroProgress();
+  /* a frame callback that never came back (a page restored from memory can lose one): start a new one */
+  if (rafId !== null && performance.now() - tickAt > 500) { cancelAnimationFrame(rafId); rafId = null; lastTick = 0; }
+  if (rafId === null && target !== shown) { tickAt = performance.now(); rafId = requestAnimationFrame(tick); }
+}
+d.addEventListener('visibilitychange', () => { if (!d.hidden) redraw(); });
+addEventListener('pageshow', e => { if (e.persisted) redraw(); });
+addEventListener('load', onScroll);
+cv.addEventListener('contextrestored', redraw);
+
+function runLoadRamp() {
+  if (RM.matches) { loadK = 1; return; }
+  const t0 = performance.now() + 250;
+  const step = now => {
+    const t = clamp((now - t0) / 1500, 0, 1);
+    loadK = 1 - Math.pow(1 - t, 3);
+    if (scrubOn) updateCaptions(shown);
+    if (t < 1) requestAnimationFrame(step);
+  };
+  requestAnimationFrame(step);
+}
+
+function initHeroOnce() {
+  if (inited) return;
+  inited = true;
+  posters[0].style.backgroundImage = "url('" + frameSrc(0) + "')";
+  runLoadRamp();
+  if (!ctx) { failVideo(); return; }
+  webpOK().then(ok => { if (ok) loadFrames(); else failVideo(); });
+}
+
+function failVideo() {
+  if (stage.classList.contains('video-failed')) return;
+  stage.classList.add('video-failed');
+  posters[1].style.backgroundImage = "url('" + ENDING + "')";
+}
+
+const GATES = [
+  '(prefers-reduced-motion: reduce)',
+  '(orientation: landscape) and (pointer: coarse) and (max-height: 560px)'
+];
+const MQLS = GATES.map(q => matchMedia(q));
+function enableScrub() {
+  if (scrubOn) return;
+  scrubOn = true;
+  initHeroOnce();
+  addEventListener('scroll', onScroll, { passive: true });
+  addEventListener('resize', onScroll, { passive: true });
+  bands.forEach(b => { b.op = -1; b.k = -1; b.on = null; });
+  late = null; pastCue = null; vxLast = null;
+  unpinFinalStates();
+  redraw();
+}
+function disableScrub() {
+  if (!scrubOn) return;
+  scrubOn = false;
+  removeEventListener('scroll', onScroll);
+  removeEventListener('resize', onScroll);
+  if (rafId !== null) { cancelAnimationFrame(rafId); rafId = null; lastTick = 0; }
+}
+function applyHeroMode() {
+  if (MQLS.some(m => m.matches)) disableScrub(); else enableScrub();
+}
+MQLS.forEach(m => onMQ(m, applyHeroMode));
 
 /* ---------- reduced motion, live in both directions ---------- */
 function pinToFinalStates() {
@@ -1160,7 +1526,7 @@ function unpinFinalStates() {
   mpLast = -1;
   queuePage();
 }
-onMQ(RM, e => { if (e.matches) pinToFinalStates(); else unpinFinalStates(); });
+onMQ(RM, e => { if (e.matches) pinToFinalStates(); else applyHeroMode(); });
 
 /* ---------- entrances and living elements ---------- */
 const rio = new IntersectionObserver(es => es.forEach(e => {
@@ -1375,6 +1741,7 @@ $$('[data-wa]').forEach(a => a.addEventListener('click', e => {
 
 /* ---------- start ---------- */
 renderOrder();
+applyHeroMode();
 if (RM.matches) pinToFinalStates();
 updatePage();
 })();
